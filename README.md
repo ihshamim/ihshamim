@@ -39,13 +39,13 @@ I study **Computer Science and Engineering** and build tools for people who work
 ## Project List
 
 <!-- Copy this row directly below the last project, without a blank line.
-| [Project name](REPO_URL) | Short description | [Open](PROJECT_URL) |
+| <img src="LOGO_URL" width="40" alt=""> | [Project name](REPO_URL) | Short description | [Open](PROJECT_URL) |
 Edit or delete one row to update or remove a project.
 -->
 
-| Project | Description | Link |
-| :--- | :--- | :--- |
-| [**iTabBD**](https://github.com/ihshamim/iTabBD) | Customizable Chrome new tab dashboard in English and বাংলা | [Add to Chrome ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
+| Logo | Project | Description | Link |
+| :---: | :--- | :--- | :--- |
+| <img src="itabbd-logo.png" width="40" alt="iTabBD"> | [**iTabBD**](https://github.com/ihshamim/iTabBD) | Chrome extension for a custom new tab in English and বাংলা | [Add to Chrome ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
 
 [Browse all repositories ↗](https://github.com/ihshamim?tab=repositories)
 
