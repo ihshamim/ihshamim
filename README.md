@@ -41,7 +41,9 @@ Group shortcuts, check the weather and see Gregorian, Bangla and Hijri dates tog
 
 ## GitHub activity
 
-<!-- graphics -->
+![GitHub statistics and weekly activity](activity.svg)
+
+![Contribution snake](snake.svg)
 
 [![Profile views](https://komarev.com/ghpvc/?username=ihshamim&color=155678&style=flat-square)](https://github.com/ihshamim)
 
