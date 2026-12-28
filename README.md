@@ -38,13 +38,14 @@ I study **Computer Science and Engineering** and build tools for people who work
 
 ## Project List
 
-<!-- PROJECT LIST
-Copy the example below to a new line AFTER this comment, before the repository link.
-Replace the name, URL and description. Edit or delete a line to update or remove a project.
-- [Project name](https://example.com) · One sentence about the project.
+<!-- Copy this row directly below the last project, without a blank line.
+| [Project name](REPO_URL) | Short description | [Open](PROJECT_URL) |
+Edit or delete one row to update or remove a project.
 -->
 
-- **[iTabBD](https://github.com/ihshamim/iTabBD)** · A customizable Chrome new tab dashboard in English and বাংলা. [Add to Chrome ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb)
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| [**iTabBD**](https://github.com/ihshamim/iTabBD) | Customizable Chrome new tab dashboard in English and বাংলা | [Add to Chrome ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
 
 [Browse all repositories ↗](https://github.com/ihshamim?tab=repositories)
 
