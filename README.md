@@ -6,9 +6,24 @@
 
 I’m Shamim, a graphic designer and computer engineer based in Dhaka, Bangladesh. I’ve spent **6+ years** working across brand identity and front-end development. My favorite part is carrying a visual idea from the first sketch through to a working interface.
 
-I study **Computer Science and Engineering** and created **iTabBD** for people who work in English and বাংলা. I also make videos and explore ways to use AI and automation in my design workflow.
+I study **Computer Science and Engineering** and build tools for people who work in English and বাংলা. I also make videos and explore ways to use AI and automation in my design workflow.
 
 ## Skills & tools
+
+<p align="center">
+<img src="skill-0.svg" width="124" alt="Graphic Design">
+<img src="skill-1.svg" width="124" alt="Programming">
+<img src="skill-2.svg" width="124" alt="Generative AI">
+<img src="skill-3.svg" width="124" alt="App Design">
+<img src="skill-4.svg" width="124" alt="Web Design">
+<img src="skill-5.svg" width="124" alt="UI Design">
+<img src="skill-6.svg" width="124" alt="Brand Identity">
+<img src="skill-7.svg" width="124" alt="Video Editing">
+<img src="skill-8.svg" width="124" alt="Automation">
+<img src="skill-9.svg" width="124" alt="Data Visuals">
+<img src="skill-10.svg" width="124" alt="Content">
+<img src="skill-11.svg" width="124" alt="Extensions">
+</p>
 
 ![Illustrator, Photoshop, HTML, CSS, JavaScript, Premiere Pro, Git, GitHub and VS Code](https://skillicons.dev/icons?i=ai,ps,html,css,js,pr,git,github,vscode)
 
@@ -21,23 +36,15 @@ I study **Computer Science and Engineering** and created **iTabBD** for people w
 | Applications | AppSheet · Google Sheets · Chrome extensions |
 | Development | GitHub · Git · VS Code |
 
-## Selected projects
+## Project List
 
-<a href="https://github.com/ihshamim/iTabBD"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/tab-compact.svg"><img src="tab.svg" width="100%" alt="iTabBD • Chrome extension"></picture></a>
+<!-- PROJECT LIST
+Copy the example below to a new line AFTER this comment, before the repository link.
+Replace the name, URL and description. Edit or delete a line to update or remove a project.
+- [Project name](https://example.com) · One sentence about the project.
+-->
 
-[![Preview the iTabBD dashboard](https://raw.githubusercontent.com/ihshamim/iTabBD/HEAD/iTabBD-cover.png)](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb)
-
-Group shortcuts, check the weather and see Gregorian, Bangla and Hijri dates together in a new tab.
-
-[**Add to Chrome ↗**](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) · [Explore iTabBD](https://github.com/ihshamim/iTabBD)
-
-<a href="https://github.com/ihshamim/Win-bat-Tools"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/bat-compact.svg"><img src="bat.svg" width="100%" alt="Win-bat-Tools • Windows batch scripts"></picture></a>
-
-[Browse Windows scripts ↗](https://github.com/ihshamim/Win-bat-Tools)
-
-<a href="https://github.com/ihshamim/Portfolio"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/folio-compact.svg"><img src="folio.svg" width="100%" alt="Portfolio • Web design"></picture></a>
-
-[Visit my website ↗](https://ihshamim.blogspot.com/) · [Portfolio repository](https://github.com/ihshamim/Portfolio) · [All projects](https://github.com/ihshamim?tab=repositories)
+[Browse all repositories ↗](https://github.com/ihshamim?tab=repositories)
 
 ## GitHub activity
 
@@ -48,4 +55,5 @@ Group shortcuts, check the weather and see Gregorian, Bangla and Hijri dates tog
 [![Profile views](https://komarev.com/ghpvc/?username=ihshamim&color=155678&style=flat-square)](https://github.com/ihshamim)
 
 <a href="mailto:ih.shamim.personal@gmail.com"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/wave-compact.svg"><img src="wave.svg" width="100%" alt="Let’s create something extraordinary together • Email IH Shamim"></picture></a>
+
 
