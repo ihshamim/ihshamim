@@ -1,6 +1,6 @@
-![IH Shamim • Graphic Designer and Computer Engineer • Dhaka, Bangladesh](hero.svg)
+<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/hero-compact.svg"><img src="hero.svg" width="100%" alt="IH Shamim • Graphic Designer and Computer Engineer • Dhaka, Bangladesh"></picture>
 
-<p align="center"><a href="https://ihshamim.blogspot.com/"><img src="link0.svg" width="15%" alt="Website"/></a> <a href="mailto:ih.shamim.personal@gmail.com"><img src="link1.svg" width="15%" alt="Email"/></a> <a href="https://wa.me/8801313831234"><img src="link2.svg" width="15%" alt="WhatsApp"/></a> <a href="https://t.me/ihshamim"><img src="link3.svg" width="15%" alt="Telegram"/></a> <a href="https://m.me/ihshamim.fb"><img src="link4.svg" width="15%" alt="Messenger"/></a> <a href="https://github.com/ihshamim"><img src="link5.svg" width="15%" alt="GitHub"/></a></p>
+<p align="center"><a href="https://ihshamim.blogspot.com/"><img src="link0.svg" width="112" alt="Website"/></a> <a href="mailto:ih.shamim.personal@gmail.com"><img src="link1.svg" width="112" alt="Email"/></a> <a href="https://wa.me/8801313831234"><img src="link2.svg" width="112" alt="WhatsApp"/></a> <a href="https://t.me/ihshamim"><img src="link3.svg" width="112" alt="Telegram"/></a> <a href="https://m.me/ihshamim.fb"><img src="link4.svg" width="112" alt="Messenger"/></a> <a href="https://github.com/ihshamim"><img src="link5.svg" width="112" alt="GitHub"/></a></p>
 
 ## About me
 
@@ -23,7 +23,7 @@ I study **Computer Science and Engineering** and created **iTabBD** for people w
 
 ## Selected projects
 
-[![iTabBD • Chrome extension](tab.svg)](https://github.com/ihshamim/iTabBD)
+<a href="https://github.com/ihshamim/iTabBD"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/tab-compact.svg"><img src="tab.svg" width="100%" alt="iTabBD • Chrome extension"></picture></a>
 
 [![Preview the iTabBD dashboard](https://raw.githubusercontent.com/ihshamim/iTabBD/HEAD/iTabBD-cover.png)](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb)
 
@@ -31,11 +31,11 @@ Group shortcuts, check the weather and see Gregorian, Bangla and Hijri dates tog
 
 [**Add to Chrome ↗**](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) · [Explore iTabBD](https://github.com/ihshamim/iTabBD)
 
-[![Win-bat-Tools • Windows batch scripts](bat.svg)](https://github.com/ihshamim/Win-bat-Tools)
+<a href="https://github.com/ihshamim/Win-bat-Tools"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/bat-compact.svg"><img src="bat.svg" width="100%" alt="Win-bat-Tools • Windows batch scripts"></picture></a>
 
 [Browse Windows scripts ↗](https://github.com/ihshamim/Win-bat-Tools)
 
-[![Portfolio • Web design](folio.svg)](https://github.com/ihshamim/Portfolio)
+<a href="https://github.com/ihshamim/Portfolio"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/folio-compact.svg"><img src="folio.svg" width="100%" alt="Portfolio • Web design"></picture></a>
 
 [Visit my website ↗](https://ihshamim.blogspot.com/) · [Portfolio repository](https://github.com/ihshamim/Portfolio) · [All projects](https://github.com/ihshamim?tab=repositories)
 
@@ -47,4 +47,5 @@ Group shortcuts, check the weather and see Gregorian, Bangla and Hijri dates tog
 
 [![Profile views](https://komarev.com/ghpvc/?username=ihshamim&color=155678&style=flat-square)](https://github.com/ihshamim)
 
-[![Let’s create something extraordinary together • Email IH Shamim](wave.svg)](mailto:ih.shamim.personal@gmail.com)
+<a href="mailto:ih.shamim.personal@gmail.com"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/wave-compact.svg"><img src="wave.svg" width="100%" alt="Let’s create something extraordinary together • Email IH Shamim"></picture></a>
+

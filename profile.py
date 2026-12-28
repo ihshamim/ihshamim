@@ -12,15 +12,21 @@ run=best=0
 for n in counts:
  run=run+1 if n else 0
  best=max(best,run)
-s='<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380"><rect width="1200" height="380" rx="24" fill="#0b1226"/><g font-family="Arial,sans-serif" fill="white">'
-def label(x,y,v,z=22,c='#99b9df'):
+
+s='<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620"><rect width="960" height="620" rx="24" fill="#0b1226"/><g font-family="Arial,sans-serif" fill="white">'
+def label(x,y,v,z=35,c='#99b9df'):
  return f'<text x="{x}" y="{y}" font-size="{z}" fill="{c}">{html.escape(str(v))}</text>'
 for i,(k,v) in enumerate(zip(['Public repos','Stars','Contributions','Best streak'],[repos['totalCount'],sum(r['stargazerCount'] for r in repos['nodes']),sum(counts),str(best)+' days'])):
- s+=label(45+290*i,48,k)+label(45+290*i,102,v,45,'#70efdf')
-s+=label(45,156,'Top languages by code size   /   '+'   ·   '.join(k for k,v in langs.most_common(5)),24,'white')
-s+=label(45,211,'Weekly contributions   /   '+days[0]['date']+' to '+days[-1]['date'])
+ x,y=42+460*(i%2),54+127*(i//2)
+ s+=label(x,y,k)+label(x,y+60,v,55,'#70efdf')
+s+=label(42,306,'Top languages by code size')
+names=[k for k,v in langs.most_common(5)]
+for i,row in enumerate([names[:3],names[3:]]):
+ v='  ·  '.join(row)
+ s+=label(42,349+i*42,v,min(36,1350//max(1,len(v))),'white')
+s+=label(42,453,'Weekly activity  /  '+days[0]['date']+' to '+days[-1]['date'],31)
 weeks=[sum(counts[i:i+7]) for i in range(0,len(counts),7)]
 for i,n in enumerate(weeks):
- h=3+110*n/max(1,max(weeks))
- s+=f'<rect x="{45+i*21}" y="{345-h}" width="14" height="{h}" rx="5" fill="#66cfff"/>'
+ h=3+105*n/max(1,max(weeks))
+ s+=f'<rect x="{42+i*16.5}" y="{580-h}" width="11" height="{h}" rx="4" fill="#66cfff"/>'
 open('activity.svg','w').write(s+'</g></svg>')
