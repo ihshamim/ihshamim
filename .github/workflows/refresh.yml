@@ -1,0 +1,36 @@
+name: Profile graphics
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 2 * * *'
+  push:
+    paths: ['.github/workflows/refresh.yml', 'profile.py']
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 profile.py
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - uses: Platane/snk/svg-only@v3
+        continue-on-error: true
+        with:
+          github_user_name: ihshamim
+          outputs: |
+            snake.svg?color_snake=%238b5cf6&color_dots=%23182640,%23215677,%233b82f6,%2322d3ee,%232dd4bf
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add activity.svg
+          sed -i 's|<!-- graphics -->|![GitHub statistics and weekly activity](activity.svg)\n\n<!-- snake -->|' README.md
+          if test -s snake.svg; then
+            git add snake.svg
+            sed -i 's|<!-- snake -->|![Contribution snake](snake.svg)|' README.md
+          fi
+          git add README.md
+          git diff --cached --quiet || git commit -m 'Refresh public GitHub activity'
+          git push
