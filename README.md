@@ -44,6 +44,8 @@ Replace the name, URL and description. Edit or delete a line to update or remove
 - [Project name](https://example.com) · One sentence about the project.
 -->
 
+- **[iTabBD](https://github.com/ihshamim/iTabBD)** · A customizable Chrome new tab dashboard in English and বাংলা. [Add to Chrome ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb)
+
 [Browse all repositories ↗](https://github.com/ihshamim?tab=repositories)
 
 ## GitHub activity
@@ -55,5 +57,3 @@ Replace the name, URL and description. Edit or delete a line to update or remove
 [![Profile views](https://komarev.com/ghpvc/?username=ihshamim&color=155678&style=flat-square)](https://github.com/ihshamim)
 
 <a href="mailto:ih.shamim.personal@gmail.com"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/wave-compact.svg"><img src="wave.svg" width="100%" alt="Let’s create something extraordinary together • Email IH Shamim"></picture></a>
-
-
