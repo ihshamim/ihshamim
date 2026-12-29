@@ -1,1 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="480" viewBox="0 0 1200 480"><defs><linearGradient id="a"><stop stop-color="#62fbe0"/><stop offset=".5" stop-color="#58abff"/><stop offset="1" stop-color="#a387ff"/></linearGradient><radialGradient id="b" cx=".78" cy=".5" r=".75"><stop stop-color="#163964"/><stop offset="1" stop-color="#080e20"/></radialGradient></defs><style>text{font-family:Arial,sans-serif;fill:white}.spin{animation:r 46s linear infinite}.drift{animation:d 6s ease-in-out infinite}.line{animation:l 9s linear infinite}@keyframes r{to{transform:rotate(360deg)}}@keyframes d{50%{transform:translateY(-10px)}}@keyframes l{to{stroke-dashoffset:-1000}}@media(prefers-reduced-motion:reduce){*{animation:none!important}.role{opacity:0}.first{opacity:1}}</style><rect width="1200" height="480" rx="26" fill="url(#b)"/><rect x="4" y="4" width="1192" height="472" rx="26" class="line" stroke="#ff9889" stroke-width="10" pathLength="1000" stroke-dasharray="480 20" fill="none"/><text x="600" y="304" text-anchor="middle" font-size="185" font-weight="700" style="fill:#ff9889">Email</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="46" viewBox="0 0 112 46" role="img" aria-labelledby="label">
+  <title id="label">Email</title>
+  <defs>
+    <linearGradient id="surface" x2="0" y2="1">
+      <stop stop-color="#1a283d"/><stop offset="1" stop-color="#0e1727"/>
+    </linearGradient>
+    <radialGradient id="tint" cx="0" cy="0" r="1">
+      <stop stop-color="#ff9988" stop-opacity=".17"/><stop offset="1" stop-color="#ff9988" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x2=".8" y2="1">
+      <stop stop-color="#ff9988" stop-opacity=".6"/><stop offset=".72" stop-color="#829bbd" stop-opacity=".29"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#ff9988" stop-opacity="0"/><stop offset=".5" stop-color="#ff9988"/><stop offset="1" stop-color="#ff9988" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x="1" y="1" width="110" height="44" rx="11"/></clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .glint { animation: glide 7.2s cubic-bezier(.35,0,.45,1) 0.94s infinite }
+      .symbol { animation: lift 7.2s ease-in-out 0.94s infinite }
+    }
+    @keyframes glide { 0% { transform: translateX(-42px) } 35%,100% { transform: translateX(130px) } }
+    @keyframes lift { 0%,24%,100% { transform: translateY(0) } 11% { transform: translateY(-1.5px) } }
+  </style>
+  <g clip-path="url(#frame)">
+    <path fill="url(#surface)" d="M0 0h112v46H0z"/>
+    <path fill="url(#tint)" d="M0 0h112v46H0z"/>
+    <g class="glint" transform="translate(-42 0)" fill="url(#light)">
+      <path opacity=".065" d="M0 0h42L26 46h-42z"/>
+      <rect width="42" y="1" height="1.6"/>
+    </g>
+  </g>
+  <rect x="1.5" y="1.5" width="109" height="43" rx="10.5" fill="none" stroke="url(#edge)"/>
+  <g transform="translate(26 13) scale(.83333)" color="#ff9988" fill="currentColor">
+    <g class="symbol"><g fill="none" stroke="currentColor" stroke-width="1.9" stroke-linejoin="round"><rect x="1.8" y="4.2" width="20.4" height="15.6" rx="3"/><path d="m2.6 6 8.1 6.1q1.3 1 2.6 0L21.4 6"/></g></g>
+  </g>
+  <text x="69" y="27.5" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" fill="#f5f8ff">Email</text>
+</svg>
