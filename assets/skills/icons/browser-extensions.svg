@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" role="img">
   <title>Browser Extensions</title>
   <g stroke="#DC7D32" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M4 4.5h5a3 3 0 1 1 6 0h4.5V9a3 3 0 1 1 0 6v5.5H15a3 3 0 1 0-6 0H3.5V15a3 3 0 1 0 0-6V5a.5.5 0 0 1 .5-.5Z"/>
