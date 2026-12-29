@@ -11,18 +11,18 @@ I study **Computer Science and Engineering** and build tools for people who work
 ## Skills & tools
 
 <p align="center">
-<img src="assets/skills/graphic-design.svg" width="112" alt="Graphic Design">
-<img src="assets/skills/programming.svg" width="112" alt="Programming">
-<img src="assets/skills/generative-ai.svg" width="112" alt="Generative AI">
-<img src="assets/skills/app-design.svg" width="112" alt="App Design">
-<img src="assets/skills/web-design.svg" width="112" alt="Web Design">
-<img src="assets/skills/ui-design.svg" width="112" alt="UI Design"><br>
-<img src="assets/skills/brand-identity.svg" width="112" alt="Brand Identity">
-<img src="assets/skills/video-editing.svg" width="112" alt="Video Editing">
-<img src="assets/skills/automation.svg" width="112" alt="Automation">
-<img src="assets/skills/data-visuals.svg" width="112" alt="Data Visuals">
-<img src="assets/skills/content-creation.svg" width="112" alt="Content">
-<img src="assets/skills/browser-extensions.svg" width="112" alt="Extensions">
+<img src="assets/skills/graphic-design.svg?v=2" width="112" alt="Graphic Design">
+<img src="assets/skills/programming.svg?v=2" width="112" alt="Programming">
+<img src="assets/skills/generative-ai.svg?v=2" width="112" alt="Generative AI">
+<img src="assets/skills/app-design.svg?v=2" width="112" alt="App Design">
+<img src="assets/skills/web-design.svg?v=2" width="112" alt="Web Design">
+<img src="assets/skills/ui-design.svg?v=2" width="112" alt="UI Design"><br>
+<img src="assets/skills/brand-identity.svg?v=2" width="112" alt="Brand Identity">
+<img src="assets/skills/video-editing.svg?v=2" width="112" alt="Video Editing">
+<img src="assets/skills/automation.svg?v=2" width="112" alt="Automation">
+<img src="assets/skills/data-visuals.svg?v=2" width="112" alt="Data Visuals">
+<img src="assets/skills/content-creation.svg?v=2" width="112" alt="Content">
+<img src="assets/skills/browser-extensions.svg?v=2" width="112" alt="Extensions">
 </p>
 
 ![Illustrator, Photoshop, HTML, CSS, JavaScript, Premiere Pro, Git, GitHub and VS Code](https://skillicons.dev/icons?i=ai,ps,html,css,js,pr,git,github,vscode)
