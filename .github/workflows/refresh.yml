@@ -19,77 +19,6 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
-      - name: Organize existing profile files once
-        if: hashFiles('profile.py') != ''
-        run: |
-          python3 - <<'PY'
-          from pathlib import Path
-          import subprocess
-          moves = {
-            "hero.svg": "assets/banners/header-desktop.svg",
-            "hero-compact.svg": "assets/banners/header-mobile.svg",
-            "contact-wide.svg": "assets/banners/footer-desktop.svg",
-            "wave-compact.svg": "assets/banners/footer-mobile.svg",
-            "itabbd-logo.png": "assets/projects/itabbd-logo.png",
-            "activity.svg": "generated/activity-mobile.svg",
-            "activity-wide.svg": "generated/activity-desktop.svg",
-            "snake.svg": "generated/calendar-desktop.svg",
-            "snake-mobile.svg": "generated/calendar-mobile.svg",
-            "profile.py": "scripts/profile.py",
-            "link0.svg": "assets/contact/website.svg",
-            "link1.svg": "assets/contact/email.svg",
-            "link2.svg": "assets/contact/whatsapp.svg",
-            "link3.svg": "assets/contact/telegram.svg",
-            "link4.svg": "assets/contact/messenger.svg",
-            "link5.svg": "assets/contact/github.svg",
-            "skill-0.svg": "assets/skills/graphic-design.svg",
-            "skill-1.svg": "assets/skills/programming.svg",
-            "skill-2.svg": "assets/skills/generative-ai.svg",
-            "skill-3.svg": "assets/skills/app-design.svg",
-            "skill-4.svg": "assets/skills/web-design.svg",
-            "skill-5.svg": "assets/skills/ui-design.svg",
-            "skill-6.svg": "assets/skills/brand-identity.svg",
-            "skill-7.svg": "assets/skills/video-editing.svg",
-            "skill-8.svg": "assets/skills/automation.svg",
-            "skill-9.svg": "assets/skills/data-visuals.svg",
-            "skill-10.svg": "assets/skills/content-creation.svg",
-            "skill-11.svg": "assets/skills/browser-extensions.svg",
-            "tab.svg": "archive/project-cards/itabbd-desktop.svg",
-            "tab-compact.svg": "archive/project-cards/itabbd-mobile.svg",
-            "bat.svg": "archive/project-cards/windows-tools-desktop.svg",
-            "bat-compact.svg": "archive/project-cards/windows-tools-mobile.svg",
-            "folio.svg": "archive/project-cards/portfolio-desktop.svg",
-            "folio-compact.svg": "archive/project-cards/portfolio-mobile.svg",
-            "shamim.svg": "archive/banners/header-original.svg",
-            "wave.svg": "archive/banners/footer-original.svg"
-          }
-          readme = Path('README.md')
-          md = readme.read_text()
-          for old, new in moves.items():
-              assert Path(old).is_file() and not Path(new).exists(), old
-              if new.startswith(('assets/', 'generated/')):
-                  assert old in md, old
-                  md = md.replace(old, new)
-          for old, new in moves.items():
-              Path(new).parent.mkdir(parents=True, exist_ok=True)
-              subprocess.run(['git','mv','--',old,new],check=True)
-          readme.write_text(md.replace('src="LOGO_URL"','src="assets/projects/project-logo.png"'))
-          profile = Path('scripts/profile.py')
-          src = profile.read_text()
-          for old, new in moves.items():
-              if new.startswith('generated/'):
-                  assert repr(old) in src, old
-                  src = src.replace(repr(old),repr(Path(new).name))
-          src = 'from pathlib import Path\nOUTPUT = Path(__file__).resolve().parents[1] / "generated"\nOUTPUT.mkdir(exist_ok=True)\n' + src
-          src = src.replace("open('activity-", "open(OUTPUT / 'activity-").replace('with open(filename,','with open(OUTPUT / filename,')
-          assert src.count('open(OUTPUT / ')==3
-          compile(src, str(profile), 'exec')
-          profile.write_text(src)
-          Path('docs').mkdir(exist_ok=True)
-          with open('docs/README.md','x') as guide:
-              guide.write("# GitHub প্রোফাইল এডিট করার গাইড\n\n[প্রোফাইল দেখুন](https://github.com/ihshamim) · [README এডিট করুন](https://github.com/ihshamim/ihshamim/edit/main/README.md) · [অটো আপডেটের অবস্থা](https://github.com/ihshamim/ihshamim/actions/workflows/refresh.yml)\n\n| কী বদলাবেন | কোথায় পাবেন |\n| --- | --- |\n| পরিচিতি, যোগাযোগের লিংক, স্কিল ও প্রজেক্টের তালিকা | [README.md](../README.md) |\n| হেডার ও ফুটার | [assets/banners](../assets/banners/) |\n| যোগাযোগের বাটনের ছবি | [assets/contact](../assets/contact/) |\n| স্কিলের আইকন | [assets/skills](../assets/skills/) |\n| প্রজেক্টের লোগো | [assets/projects](../assets/projects/) |\n| পুরোনো ব্যানার ও প্রজেক্ট কার্ড | [archive](../archive/) |\n| অ্যাক্টিভিটি কার্ড ও ক্যালেন্ডারের ডিজাইন | [scripts/profile.py](../scripts/profile.py) |\n| স্বয়ংক্রিয়ভাবে তৈরি হওয়া ছবি | [generated](../generated/) |\n| আপডেটের সময় ও ধাপ | [.github/workflows/refresh.yml](../.github/workflows/refresh.yml) |\n\n## নতুন প্রজেক্ট যোগ করা\n\n1. লোগোটি `assets/projects/` ফোল্ডারে আপলোড করুন। ফাইলের নামে ছোট হাতের ইংরেজি অক্ষর ও হাইফেন ব্যবহার করতে পারেন।\n2. মূল `README.md` ফাইলে **Project List** খুঁজুন। টেবিলের উপরের মন্তব্যে নমুনা সারি আছে।\n3. টেবিলের শেষ সারির ঠিক নিচে ফাঁকা লাইন ছাড়া নমুনাটি পেস্ট করুন। ক্রমিক নম্বর, লোগোর পাথ, নাম, বিবরণ, তারিখ, কন্ট্রিবিউটর ও লিংক বদলান।\n4. **Preview** দেখে **Commit changes** চাপুন। পরে একই সারি বদলে বা মুছে তালিকা সংশোধন করতে পারবেন।\n\n## ছবি ও অটো আপডেট\n\nএকই নাম ও পাথে ছবি বদলালে README বদলাতে হবে না। নাম বদলালে README-তে সংশ্লিষ্ট src ও srcset ঠিক করুন। ব্যানার ও ক্যালেন্ডারের মোবাইল এবং ডেস্কটপ সংস্করণ আলাদা।\n\nপ্রতি ঘণ্টার শুরুতে **Profile graphics** চালানোর শিডিউল আছে। সময় কিছুটা পিছোতে পারে। generated ফোল্ডারের ছবি সরাসরি বদলালে পরের রানে তা প্রতিস্থাপিত হবে। স্থায়ী পরিবর্তনের জন্য স্ক্রিপ্ট এডিট করুন। প্রয়োজনে **Actions → Profile graphics → Run workflow** ব্যবহার করুন।\n")
-          PY
-          git add README.md docs/README.md scripts/profile.py
       - name: Render desktop and mobile graphics
         run: python3 scripts/profile.py
         env:
@@ -100,7 +29,7 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add generated/activity-mobile.svg generated/activity-desktop.svg generated/calendar-desktop.svg generated/calendar-mobile.svg
           if git diff --cached --quiet; then exit 0; fi
-          git commit -m 'Organize profile assets, scripts, generated graphics and editing guide'
+          git commit -m 'Refresh public GitHub activity'
           for attempt in 1 2 3 4; do
             git fetch origin main
             git rebase origin/main
