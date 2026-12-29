@@ -53,7 +53,7 @@ Edit or delete one row to update or remove a project.
 
 <picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/activity.svg"><img width="100%" src="activity-wide.svg" alt="GitHub statistics and weekly activity"></picture>
 
-![Contribution snake](snake.svg)
+<a href="https://github.com/ihshamim#js-contribution-activity-description"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/snake-mobile.svg"><img width="100%" src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/snake.svg" alt="Contribution calendar for the past year. Open the interactive GitHub calendar."></picture></a>
 
 [![Profile views](https://komarev.com/ghpvc/?username=ihshamim&color=155678&style=flat-square)](https://github.com/ihshamim)
 
