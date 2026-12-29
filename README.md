@@ -19,7 +19,7 @@ Edit or delete a row and adjust SN as needed. Icons are optional. See assets/too
 | :---: | :---: | :--- | :--- |
 | 01 | ![][graphic-design]<br>**Graphic Design** | ![][illustrator] Illustrator<br>![][photoshop] Photoshop<br>![][canva] Canva | Vector art, photo editing and print layouts |
 | 02 | ![][ui-design]<br>**UI Design** | ![][figma] Figma<br>![][illustrator] Illustrator | Wireframes, UI kits and layouts |
-| 03 | ![][video-editing]<br>**Video Editing** | ![][premiere-pro] Premiere Pro<br>![][after-effects] Adobe After Effects<br>![][capcut] CapCut | Clip editing, transitions and titles |
+| 03 | ![][video-editing]<br>**Video Editing** | ![][premiere-pro] Premiere Pro<br>![][after-effects] Adobe After Effects<br>![][capcut] CapCut | Clip editing, transitions and titles |
 | 04 | ![][audio-editing]<br>**Audio Editing** | ![][adobe-audition] Adobe Audition<br>![][fl-studio] FL Studio | Cuts, noise removal and mixing |
 | 05 | ![][programming]<br>**Coding** | ![][javascript] JavaScript<br>![][typescript] TypeScript<br>![][python] Python | Code, logic and bug fixes |
 | 06 | ![][web-design]<br>**Web Design** | ![][html5] HTML5<br>![][css3] CSS3<br>![][vs-code] VS Code | Responsive layouts with HTML and CSS Grid |
@@ -27,7 +27,7 @@ Edit or delete a row and adjust SN as needed. Icons are optional. See assets/too
 | 08 | ![][browser-extensions]<br>**Browser Extensions** | ![][chrome-extensions] Chrome Extensions<br>![][git] Git<br>![][github] GitHub | New tab pages, browser APIs and version control |
 | 09 | ![][generative-ai]<br>**Generative AI** | ![][chatgpt] ChatGPT<br>![][gemini] Gemini<br>![][claude] Claude | AI image ideas and art prompts |
 | 10 | ![][data-automation]<br>**Data Visuals & Automation** | ![][appsheet] AppSheet<br>![][google-sheets] Google Sheets<br>![][excel] Excel | Charts, dashboards, form rules and task alerts |
-| 11 | ![][content-creation]<br>**Content Creation** | ![][canva] Canva<br>![][premiere-pro] Premiere Pro<br>![][after-effects] Adobe After Effects<br>![][capcut] CapCut<br>![][adobe-audition] Adobe Audition<br>![][fl-studio] FL Studio<br>![][blogger] Blogger<br>![][wordpress] WordPress<br>![][youtube] YouTube | Video editing, audio mixing, blog posts and social media art |
+| 11 | ![][content-creation]<br>**Content Creation** | ![][canva] Canva<br>![][premiere-pro] Premiere Pro<br>![][after-effects] Adobe After Effects<br>![][capcut] CapCut<br>![][adobe-audition] Adobe Audition<br>![][fl-studio] FL Studio<br>![][blogger] Blogger<br>![][wordpress] WordPress<br>![][youtube] YouTube | Video editing, audio mixing,<br>blog posts and social media art |
 
 ## Project List
 
