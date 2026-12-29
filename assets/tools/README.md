@@ -1,10 +1,21 @@
-# Tools artwork
+# Skills & Tools
 
-The [Skills & Tools table](../../README.md#skills--tools) pairs 11 skills with 29 tools. Each skill has a [24 px icon](../skills/icons/). Each tool uses an 18 px logo from this folder. The same tool can appear in more than one row.
+[Edit skills.md](https://github.com/ihshamim/ihshamim/edit/main/assets/skills/skills.md) · [View the table](../skills/skills.md) · [Check the update](https://github.com/ihshamim/ihshamim/actions/workflows/skills.yml)
 
-To change a skill, edit its `<tr>` in the profile README. The four cells contain the serial number (SN), the skill, the tools and the techniques. Keep the SN column in sequence when adding or moving rows. Place each tool name after its image and separate tools with `<br>`. The `&shy;` characters allow long words to wrap on narrow screens.
+## স্কিল ও টুল পরিবর্তন
 
-The previous combined files, `tools-desktop.svg` and `tools-mobile.svg`, are retained as backups. The profile no longer loads them.
+প্রথম দুই লাইন রেখে তার নিচে প্রতি লাইনে একটি স্কিল লিখুন। তিনটি অংশ আলাদা করতে | ব্যবহার করুন। টুলের নামগুলো কমা দিয়ে আলাদা করুন।
+
+```text
+Audio Editing | Adobe Audition, FL Studio | Cuts, noise removal and mixing
+```
+
+- স্কিল যোগ করতে নতুন লাইন লিখুন। মুছতে সেই লাইনটি সরান। ক্রম বদলাতে লাইনটি ওপরে বা নিচে নিন।
+- একই টুল একাধিক স্কিলে রাখা যায়। এক সারিতে পরিবর্তন করলে অন্য সারি আগের মতো থাকবে।
+- **Commit changes** দিয়ে main ব্রাঞ্চে সেভ করুন। GitHub Actions সিরিয়াল নম্বর, আইকন ও দুই স্ক্রিনের টেবিল আপডেট করবে।
+- নতুন নামের লোগো না থাকলে প্রথম অক্ষর দেখা যাবে। লোগো দিতে ছোট হাতের অক্ষরে নাম লিখে স্পেসের বদলে হাইফেন দিন। যেমন FL Studio-এর জন্য [assets/tools](./) ফোল্ডারে `fl-studio.svg`। স্কিলের আইকন দিন [assets/skills/icons](../skills/icons/) ফোল্ডারে।
+
+The [renderer](../../scripts/skills.py) uses the same list for both sizes. The older tools-desktop.svg and tools-mobile.svg files are backups.
 
 ## Sources and credits
 
