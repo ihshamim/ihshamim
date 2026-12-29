@@ -51,7 +51,7 @@ Edit or delete one row to update or remove a project.
 
 ## GitHub activity
 
-![GitHub statistics and weekly activity](activity.svg?v=2)
+![GitHub statistics and weekly activity](https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/activity.svg)
 
 ![Contribution snake](snake.svg)
 
