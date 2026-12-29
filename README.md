@@ -39,13 +39,13 @@ I study **Computer Science and Engineering** and build tools for people who work
 ## Project List
 
 <!-- Copy this row directly below the last project, without a blank line.
-| <img src="LOGO_URL" width="40" alt=""> | [Project name](REPO_URL) | Short description | [Open](PROJECT_URL) |
+| 02 | <img src="LOGO_URL" width="36" alt=""> | [Project name](REPO_URL) | Short description | YYYY-MM-DD | Ongoing | [Name](PROFILE_URL) | [Open](PROJECT_URL) |
 Edit or delete one row to update or remove a project.
 -->
 
-| Logo | Project | Description | Link |
-| :---: | :--- | :--- | :--- |
-| <img src="itabbd-logo.png" width="40" alt="iTabBD"> | [**iTabBD**](https://github.com/ihshamim/iTabBD) | Chrome extension for a custom new tab in English and বাংলা | [Add to Chrome ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
+| No. | Logo | Project | Description | Start Date | End Date | Contributor | Link |
+| :---: | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
+| 01 | <img src="itabbd-logo.png" width="36" alt="iTabBD"> | [**iTabBD**](https://github.com/ihshamim/iTabBD) | Bilingual new tab dashboard | TBD | Ongoing | [IH Shamim](https://github.com/ihshamim) | [Add to Chrome ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
 
 [Browse all repositories ↗](https://github.com/ihshamim?tab=repositories)
 
