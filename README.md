@@ -10,13 +10,24 @@ I study **Computer Science and Engineering** and build tools for people who work
 
 ## Skills & Tools
 
-<!-- Edit assets/skills/skills.md to update both sizes. See assets/tools/README.md for instructions. -->
-<a href="https://github.com/ihshamim/ihshamim/blob/main/assets/skills/skills.md">
-  <picture>
-    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/skills-mobile.svg">
-    <img width="100%" src="generated/skills-desktop.svg" alt="Skills, tools and techniques. Open the text version of the table.">
-  </picture>
-</a>
+<!-- One line per skill. Copy this example directly under the last row, with no blank lines.
+| 12 | **Skill name** | Tool A<br>Tool B | Short description |
+Edit or delete a row and adjust SN as needed. Icons are optional. See assets/tools/README.md.
+-->
+
+| SN | Skills | Tools | Techniques |
+| :---: | :---: | :--- | :--- |
+| 01 | ![][graphic-design]<br>**Graphic Design** | ![][illustrator] Illustrator<br>![][photoshop] Photoshop<br>![][canva] Canva | Vector art, photo editing and print layouts |
+| 02 | ![][ui-design]<br>**UI Design** | ![][figma] Figma<br>![][illustrator] Illustrator | Wireframes, UI kits and layouts |
+| 03 | ![][video-editing]<br>**Video Editing** | ![][premiere-pro] Premiere Pro<br>![][after-effects] Adobe After Effects<br>![][capcut] CapCut | Clip editing, transitions and titles |
+| 04 | ![][audio-editing]<br>**Audio Editing** | ![][adobe-audition] Adobe Audition<br>![][fl-studio] FL Studio | Cuts, noise removal and mixing |
+| 05 | ![][programming]<br>**Coding** | ![][javascript] JavaScript<br>![][typescript] TypeScript<br>![][python] Python | Code, logic and bug fixes |
+| 06 | ![][web-design]<br>**Web Design** | ![][html5] HTML5<br>![][css3] CSS3<br>![][vs-code] VS Code | Responsive layouts with HTML and CSS Grid |
+| 07 | ![][app-design]<br>**App Design** | ![][appsheet] AppSheet<br>![][firebase] Firebase<br>![][android-studio] Android Studio | App layouts, forms and data sync |
+| 08 | ![][browser-extensions]<br>**Browser Extensions** | ![][chrome-extensions] Chrome Extensions<br>![][git] Git<br>![][github] GitHub | New tab pages, browser APIs and version control |
+| 09 | ![][generative-ai]<br>**Generative AI** | ![][chatgpt] ChatGPT<br>![][gemini] Gemini<br>![][claude] Claude | AI image ideas and art prompts |
+| 10 | ![][data-automation]<br>**Data Visuals & Automation** | ![][appsheet] AppSheet<br>![][google-sheets] Google Sheets<br>![][excel] Excel | Charts, dashboards, form rules and task alerts |
+| 11 | ![][content-creation]<br>**Content Creation** | ![][canva] Canva<br>![][premiere-pro] Premiere Pro<br>![][after-effects] Adobe After Effects<br>![][capcut] CapCut<br>![][adobe-audition] Adobe Audition<br>![][fl-studio] FL Studio<br>![][blogger] Blogger<br>![][wordpress] WordPress<br>![][youtube] YouTube | Video editing, audio mixing, blog posts and social media art |
 
 ## Project List
 
@@ -40,3 +51,47 @@ Edit or delete one row to update or remove a project.
 [![Profile views](https://komarev.com/ghpvc/?username=ihshamim&color=155678&style=flat-square)](https://github.com/ihshamim)
 
 <a href="mailto:ih.shamim.personal@gmail.com"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/banners/footer-mobile.svg"><img src="assets/banners/footer-desktop.svg" width="100%" alt="Let’s create together • Email IH Shamim"></picture></a>
+
+<!-- Skill and tool icon references -->
+
+[graphic-design]: assets/skills/icons/graphic-design.svg
+[ui-design]: assets/skills/icons/ui-design.svg
+[video-editing]: assets/skills/icons/video-editing.svg
+[audio-editing]: assets/skills/icons/audio-editing.svg
+[programming]: assets/skills/icons/programming.svg
+[web-design]: assets/skills/icons/web-design.svg
+[app-design]: assets/skills/icons/app-design.svg
+[browser-extensions]: assets/skills/icons/browser-extensions.svg
+[generative-ai]: assets/skills/icons/generative-ai.svg
+[data-automation]: assets/skills/icons/data-automation.svg
+[content-creation]: assets/skills/icons/content-creation.svg
+
+[after-effects]: assets/tools/after-effects.svg
+[adobe-audition]: assets/tools/adobe-audition.svg
+[android-studio]: assets/tools/android-studio.svg
+[appsheet]: assets/tools/appsheet.svg
+[blogger]: assets/tools/blogger.svg
+[css3]: assets/tools/css3.svg
+[canva]: assets/tools/canva.svg
+[capcut]: assets/tools/capcut.svg
+[chatgpt]: assets/tools/chatgpt.svg
+[chrome-extensions]: assets/tools/chrome-extensions.svg
+[claude]: assets/tools/claude.svg
+[excel]: assets/tools/excel.svg
+[fl-studio]: assets/tools/fl-studio.svg
+[figma]: assets/tools/figma.svg
+[firebase]: assets/tools/firebase.svg
+[gemini]: assets/tools/gemini.svg
+[git]: assets/tools/git.svg
+[github]: assets/tools/github.svg
+[google-sheets]: assets/tools/google-sheets.svg
+[html5]: assets/tools/html5.svg
+[illustrator]: assets/tools/illustrator.svg
+[javascript]: assets/tools/javascript.svg
+[photoshop]: assets/tools/photoshop.svg
+[premiere-pro]: assets/tools/premiere-pro.svg
+[python]: assets/tools/python.svg
+[typescript]: assets/tools/typescript.svg
+[vs-code]: assets/tools/vs-code.svg
+[wordpress]: assets/tools/wordpress.svg
+[youtube]: assets/tools/youtube.svg
