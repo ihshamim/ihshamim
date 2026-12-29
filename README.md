@@ -26,30 +26,36 @@ I study **Computer Science and Engineering** and build tools for people who work
 </p>
 
 <p align="center">
-  <img src="assets/tools/illustrator.svg" width="28" height="28" alt="Illustrator" title="Illustrator">
-  <img src="assets/tools/photoshop.svg" width="28" height="28" alt="Photoshop" title="Photoshop">
+  <img src="assets/tools/premiere-pro.svg" width="28" height="28" alt="Premiere Pro" title="Premiere Pro">
+  <img src="assets/tools/after-effects.svg" width="28" height="28" alt="Adobe After Effects" title="Adobe After Effects">
+  <img src="assets/tools/capcut.svg" width="28" height="28" alt="CapCut" title="CapCut">
+  &nbsp;
   <img src="assets/tools/html5.svg" width="28" height="28" alt="HTML5" title="HTML5">
   <img src="assets/tools/css3.svg" width="28" height="28" alt="CSS3" title="CSS3">
   <img src="assets/tools/javascript.svg" width="28" height="28" alt="JavaScript" title="JavaScript">
-  <img src="assets/tools/premiere-pro.svg" width="28" height="28" alt="Premiere Pro" title="Premiere Pro">
-  <img src="assets/tools/git.svg" width="28" height="28" alt="Git" title="Git">
-  <img src="assets/tools/github.svg" width="28" height="28" alt="GitHub" title="GitHub">
-  <img src="assets/tools/vs-code.svg" width="28" height="28" alt="VS Code" title="VS Code">
-  <img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/tools/appsheet.svg" width="28" height="28" alt="AppSheet" title="AppSheet">
-  <img src="assets/tools/google-sheets.svg" width="28" height="28" alt="Google Sheets" title="Google Sheets">
-  <img src="assets/tools/excel.svg" width="28" height="28" alt="Excel" title="Excel">
-  <img src="assets/tools/capcut.svg" width="28" height="28" alt="CapCut" title="CapCut">
-  <img src="assets/tools/chatgpt.svg" width="28" height="28" alt="ChatGPT" title="ChatGPT">
-  <img src="assets/tools/gemini.svg" width="28" height="28" alt="Gemini" title="Gemini">
-  <img src="assets/tools/blogger.svg" width="28" height="28" alt="Blogger" title="Blogger">
-  <img src="assets/tools/chrome.svg" width="28" height="28" alt="Chrome" title="Chrome">
-  <img src="assets/tools/canva.svg" width="28" height="28" alt="Canva" title="Canva">
-  <img src="assets/tools/figma.svg" width="28" height="28" alt="Figma" title="Figma">
   <img src="assets/tools/typescript.svg" width="28" height="28" alt="TypeScript" title="TypeScript">
   <img src="assets/tools/python.svg" width="28" height="28" alt="Python" title="Python">
-  <img src="assets/tools/after-effects.svg" width="28" height="28" alt="Adobe After Effects" title="Adobe After Effects">
+  &nbsp;
+  <img src="assets/tools/vs-code.svg" width="28" height="28" alt="VS Code" title="VS Code">
+  <img src="assets/tools/git.svg" width="28" height="28" alt="Git" title="Git">
+  <img src="assets/tools/github.svg" width="28" height="28" alt="GitHub" title="GitHub">
+  &nbsp;
+  <img src="assets/tools/chrome-extensions.svg" width="28" height="28" alt="Chrome Extensions" title="Chrome Extensions">
   <img src="assets/tools/firebase.svg" width="28" height="28" alt="Firebase" title="Firebase">
+  <img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/tools/appsheet.svg" width="28" height="28" alt="AppSheet" title="AppSheet">
   <img src="assets/tools/wordpress.svg" width="28" height="28" alt="WordPress" title="WordPress">
+  <img src="assets/tools/blogger.svg" width="28" height="28" alt="Blogger" title="Blogger">
+  &nbsp;
+  <img src="assets/tools/illustrator.svg" width="28" height="28" alt="Illustrator" title="Illustrator">
+  <img src="assets/tools/photoshop.svg" width="28" height="28" alt="Photoshop" title="Photoshop">
+  <img src="assets/tools/figma.svg" width="28" height="28" alt="Figma" title="Figma">
+  <img src="assets/tools/canva.svg" width="28" height="28" alt="Canva" title="Canva">
+  &nbsp;
+  <img src="assets/tools/chatgpt.svg" width="28" height="28" alt="ChatGPT" title="ChatGPT">
+  <img src="assets/tools/gemini.svg" width="28" height="28" alt="Gemini" title="Gemini">
+  &nbsp;
+  <img src="assets/tools/google-sheets.svg" width="28" height="28" alt="Google Sheets" title="Google Sheets">
+  <img src="assets/tools/excel.svg" width="28" height="28" alt="Excel" title="Excel">
 </p>
 
 | Focus | Tools and techniques |
