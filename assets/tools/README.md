@@ -11,13 +11,13 @@
 ## স্কিল
 
 ```markdown
-| 04 | ![][audio-editing]<br>**Audio Editing** | ![][adobe-audition] Adobe Audition<br>![][fl-studio] FL Studio | Cuts, noise removal and mixing |
-| 12 | **Skill name** | Tool A<br>Tool B | Short description |
+| 04 | **Audio Editing** | Adobe Audition, FL Studio | Cuts, noise removal and mixing |
+| 12 | **Skill name** | Tool A, Tool B | Short description |
 ```
 
-- টুলের মাঝে `<br>` দিন। একটি টুল সরালে পাশের অতিরিক্ত `<br>` মুছুন।
-- ছবির জন্য `![][fl-studio]` অংশটি অন্য সারিতেও ব্যবহার করতে পারেন। শুধু নাম দিলেও চলবে।
-- নতুন আইকন [স্কিল](../skills/icons/) বা [টুল](./) ফোল্ডারে দিয়ে README.md-এর শেষে একবার ফাইলের ঠিকানা লিখুন। যেমন `[my-tool]: assets/tools/my-tool.svg`। এরপর সারিতে লিখুন `![][my-tool] My Tool`।
+টেবিলে শুধু নাম ও বর্ণনা লিখুন। টুলের নামগুলো কমা দিয়ে আলাদা করুন। আইকন বা ছবির লিংক দিতে হবে না।
+
+উপরের অ্যানিমেশন দুটি আলাদা SVG ফাইলে রাখা হয়েছে। তালিকা এডিট করলে অ্যানিমেশনের ছবি নিজে থেকে বদলাবে না। আইকন বদলাতে [ডেস্কটপ](../skills/overview-desktop.svg) ও [মোবাইল](../skills/overview-mobile.svg) দুই সংস্করণই আপডেট করুন।
 
 ## প্রজেক্ট
 
@@ -26,8 +26,6 @@
 ```
 
 নমুনার নাম, লিংক ও [লোগো](../projects/) বদলে নিন। লোগো না থাকলে দ্বিতীয় ঘরে শুধু একটি ড্যাশ দিন।
-
-প্রোফাইলের দুটি টেবিলই সরাসরি README.md থেকে দেখা যায়। নতুন SVG আইকনে `viewBox` রেখে স্কিলের জন্য `width="20" height="20"` ও টুলের জন্য `width="18" height="18"` দিন।
 
 ## Sources and credits
 
