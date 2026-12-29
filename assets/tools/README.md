@@ -1,6 +1,8 @@
 # Tools artwork
 
-The profile uses 24 individual static SVG files at 28 px. To add or replace a tool, put its SVG in this folder and edit the corresponding image under **Skills & tools** in the [profile README](../../README.md). Each image wraps independently on narrow screens.
+The [Skills & Tools table](../../README.md#skills--tools) pairs 12 skills with 24 tools. Each skill has a [24 px icon](../skills/icons/). Each tool uses an 18 px logo from this folder. The same tool can appear in more than one row.
+
+To change a skill, edit its `<tr>` in the profile README. The three cells contain the skill, the tools and the techniques. Place each tool name after its image and separate tools with `<br>`. The `&shy;` characters allow long words to wrap on narrow screens.
 
 The previous combined files, `tools-desktop.svg` and `tools-mobile.svg`, are retained as backups. The profile no longer loads them.
 
