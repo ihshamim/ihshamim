@@ -1,13 +1,15 @@
 # Tools artwork
 
-The [desktop](tools-desktop.svg) and [mobile](tools-mobile.svg) grids display the same 24 logos in the same order. The profile selects the mobile grid up to 767 px. The animations stop when reduced motion is enabled.
+The profile uses 24 individual static SVG files at 28 px. To add or replace a tool, put its SVG in this folder and edit the corresponding image under **Skills & tools** in the [profile README](../../README.md). Each image wraps independently on narrow screens.
+
+The previous combined files, `tools-desktop.svg` and `tools-mobile.svg`, are retained as backups. The profile no longer loads them.
 
 ## Sources and credits
 
-- [Skill Icons](https://github.com/tandpfun/skill-icons/tree/main/icons) by tandpfun supplies the original nine tiles from Illustrator through VS Code, plus Figma, TypeScript, Python, Adobe After Effects, Firebase and WordPress. The Firebase tile uses the vector layers without the two bitmap shadows.
-- [SVGL](https://github.com/pheralb/svgl/tree/main/static/library) provides the Microsoft Excel, OpenAI, Gemini, Chrome and Canva marks. The OpenAI mark is displayed in white.
+- [Skill Icons](https://github.com/tandpfun/skill-icons/tree/main/icons) by tandpfun supplies the original nine tiles from Illustrator through VS Code, plus Figma, TypeScript, Python, Adobe After Effects, Firebase and WordPress. Backgrounds were removed and colors adjusted for individual display. The Firebase icon uses the vector layers without the two bitmap shadows.
+- [SVGL](https://github.com/pheralb/svgl/tree/main/static/library) provides the Microsoft Excel, OpenAI, Gemini, Chrome and Canva marks. The OpenAI mark is displayed in teal.
 - The Google AppSheet mark is redrawn in vector form from the [AppSheet logo](https://commons.wikimedia.org/wiki/File:Google_AppSheet_Logo.svg).
-- [Google Sheets](https://github.com/selfhst/icons/blob/main/svg/google-sheets.svg) and [CapCut artwork](https://github.com/selfhst/icons/blob/main/svg/capcut.svg) by [selfh.st/icons](https://github.com/selfhst/icons) are scaled and placed on light tiles under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Google Sheets](https://github.com/selfhst/icons/blob/main/svg/google-sheets.svg) and [CapCut artwork](https://github.com/selfhst/icons/blob/main/svg/capcut.svg) by [selfh.st/icons](https://github.com/selfhst/icons) are scaled for the profile under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [Blogger artwork](https://github.com/simple-icons/simple-icons/blob/develop/icons/blogger.svg) from Simple Icons is displayed in orange and white.
 
 These marks identify their respective products. All trademarks belong to their owners.
