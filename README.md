@@ -32,13 +32,13 @@ Edit or delete a row and adjust SN as needed. Icons are optional. See assets/too
 ## Project List
 
 <!-- Copy this row directly below the last project, without a blank line.
-| 02 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | YYYY-MM-DD | Ongoing | [Name](PROFILE_URL) | [Open](PROJECT_URL) |
+| 02 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | [Open](PROJECT_URL) |
 Edit or delete one row to update or remove a project.
 -->
 
-| No. | Logo | Project | Description | Start Date | End Date | Contributor | Link |
-| :---: | :---: | :--- | :--- | :---: | :---: | :--- | :---: |
-| 01 | <img src="assets/projects/itabbd-logo.png" width="36" alt="iTabBD"> | [**iTabBD**](https://github.com/ihshamim/iTabBD) | Bilingual new tab dashboard | TBD | Ongoing | [IH Shamim](https://github.com/ihshamim) | [Add to Chrome ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
+| No. | Logo | Project | Description | Link |
+| :---: | :---: | :--- | :--- | :---: |
+| 01 | <img src="assets/projects/itabbd-logo.png" width="36" alt="iTabBD"> | [**iTabBD**](https://github.com/ihshamim/iTabBD) | Bilingual new tab dashboard | [Add to Chrome ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
 
 [Browse all repositories ↗](https://github.com/ihshamim?tab=repositories)
 
