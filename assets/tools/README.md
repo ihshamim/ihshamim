@@ -1,10 +1,10 @@
 # Tools artwork
 
-The [desktop](tools-desktop.svg) and [mobile](tools-mobile.svg) grids display the same 18 logos in the same order. The profile selects the mobile grid up to 767 px. The animations stop when reduced motion is enabled.
+The [desktop](tools-desktop.svg) and [mobile](tools-mobile.svg) grids display the same 24 logos in the same order. The profile selects the mobile grid up to 767 px. The animations stop when reduced motion is enabled.
 
 ## Sources and credits
 
-- [Skill Icons](https://github.com/tandpfun/skill-icons/tree/main/icons) by tandpfun supplies the nine original tiles from Illustrator through VS Code.
+- [Skill Icons](https://github.com/tandpfun/skill-icons/tree/main/icons) by tandpfun supplies the original nine tiles from Illustrator through VS Code, plus Figma, TypeScript, Python, Adobe After Effects, Firebase and WordPress. The Firebase tile uses the vector layers without the two bitmap shadows.
 - [SVGL](https://github.com/pheralb/svgl/tree/main/static/library) provides the Microsoft Excel, OpenAI, Gemini, Chrome and Canva marks. The OpenAI mark is displayed in white.
 - The Google AppSheet mark is redrawn in vector form from the [AppSheet logo](https://commons.wikimedia.org/wiki/File:Google_AppSheet_Logo.svg).
 - [Google Sheets](https://github.com/selfhst/icons/blob/main/svg/google-sheets.svg) and [CapCut artwork](https://github.com/selfhst/icons/blob/main/svg/capcut.svg) by [selfh.st/icons](https://github.com/selfhst/icons) are scaled and placed on light tiles under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
@@ -58,5 +58,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
-
