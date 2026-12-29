@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300">
  <defs><linearGradient id="loop" gradientUnits="userSpaceOnUse" x1="0" x2="800" spreadMethod="repeat"><stop stop-color="#59efd2"/><stop offset=".5" stop-color="#64baff"/><stop offset=".74" stop-color="#b499ff"/><stop offset="1" stop-color="#59efd2"/></linearGradient><linearGradient id="a"><stop stop-color="#59efd2"/><stop offset=".5" stop-color="#64baff"/><stop offset="1" stop-color="#b499ff"/></linearGradient><radialGradient id="b" cx=".87" cy=".2" r=".96"><stop stop-color="#203e6a"/><stop offset="1" stop-color="#0b1428"/></radialGradient><clipPath id="clip"><rect width="760" height="300" rx="30"/></clipPath></defs>
- <style>.flow{animation:flow 16s linear infinite}@keyframes flow{to{transform:translateX(-800px)}}.arrow{animation:float 4s ease-in-out infinite}@keyframes float{50%{transform:translate(5px,-5px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+ <style>.flow{animation:flow 25s linear infinite}@keyframes flow{to{transform:translateX(-800px)}}.arrow{animation:float 6s ease-in-out infinite}@keyframes float{50%{transform:translate(3px,-3px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
  <g clip-path="url(#clip)" font-family="Arial,sans-serif"><rect width="760" height="300" fill="url(#b)"/>
  <text x="45" y="59" fill="#82edd9" font-size="29" font-weight="700" letter-spacing="4">GET IN TOUCH</text>
  <text x="42" y="133" font-size="49" font-weight="700" fill="white">Let’s create together.</text>
