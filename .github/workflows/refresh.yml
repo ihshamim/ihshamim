@@ -22,18 +22,12 @@ jobs:
       - run: python3 profile.py
         env:
           GH_TOKEN: ${{ github.token }}
-      - uses: Platane/snk/svg-only@v3
-        continue-on-error: true
-        with:
-          github_user_name: ihshamim
-          outputs: |
-            snake.svg?color_snake=%238b5cf6&color_dots=%23182640,%23215677,%233b82f6,%2322d3ee,%232dd4bf
       - run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add activity.svg
           if test -s activity-wide.svg; then git add activity-wide.svg; fi
-          if test -s snake.svg; then git add snake.svg; fi
+          git add snake.svg snake-mobile.svg
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Refresh public GitHub activity'
           for attempt in 1 2 3 4; do
