@@ -1,3 +1,6 @@
+from pathlib import Path
+OUTPUT = Path(__file__).resolve().parents[1] / "generated"
+OUTPUT.mkdir(exist_ok=True)
 import os,json,urllib.request as u,collections,html,datetime
 def graphql(query, **variables):
     body=json.dumps(dict(query=query,variables=variables)).encode()
@@ -117,7 +120,7 @@ for i,n in enumerate(weeks):
  s+=f'<rect class="bar" x="{x:.2f}" y="{733-h}" width="11" height="{h}" rx="4" style="animation-delay:{i*.014:.3f}s" fill="{fill}"><title>{n} contributions</title></rect>'
 s+='<circle class="ring" cx="55" cy="784" r="15" fill="#297576"/><circle cx="55" cy="784" r="7" fill="#59e6cf"/>'
 s+=label(85,794,'Last Updated · '+stamp+' (UTC+6)',34,'#8cebdc')
-open('activity.svg','w').write(s+'</g></g></svg>')
+open(OUTPUT / 'activity-mobile.svg','w').write(s+'</g></g></svg>')
 
 # Wide layout for desktop
 s=header.replace("826","410").replace("733px","343px").replace('rx="32"','rx="20"')
@@ -140,7 +143,7 @@ for i,n in enumerate(weeks):
  s+=f'<rect class="bar" x="{x:.2f}" y="{343-h}" width="10" height="{h}" rx="3" style="animation-delay:{i*.019:.3f}s" fill="{fill}"><title>{n} contributions</title></rect>'
 s+='<circle class="ring" cx="36" cy="385" r="8" fill="#22615d"/><circle cx="36" cy="385" r="4" fill="#64e7d4"/>'
 s+=label(54,391,'Last Updated · '+stamp+' (UTC+6)',16,'#9edbd8')
-open('activity-wide.svg','w').write(s+'</g></g></svg>')
+open(OUTPUT / 'activity-desktop.svg','w').write(s+'</g></g></svg>')
 
 
 
@@ -215,7 +218,7 @@ def contribution_card(compact):
     out.append(txt(W-46,y,'More',15,'#a2adb9'))
     return ''.join(out)+'</g></svg>'
 
-for compact,filename in [(False,'snake.svg'),(True,'snake-mobile.svg')]:
-    with open(filename,'w',encoding='utf-8') as output:
+for compact,filename in [(False,'calendar-desktop.svg'),(True,'calendar-mobile.svg')]:
+    with open(OUTPUT / filename,'w',encoding='utf-8') as output:
         output.write(contribution_card(compact))
 
