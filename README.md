@@ -23,7 +23,7 @@ I study **Computer Science and Engineering** and build tools for people who work
       <td align="center"><sub>02</sub></td>
       <td align="center"><img src="assets/skills/icons/ui-design.svg" title="UI Design" width="24" height="24" alt=""><br><strong>UI De&#8203;sign</strong></td>
       <td><img src="assets/tools/figma.svg" width="18" height="18" align="middle" alt="" title="Figma"> Fig&#8203;ma<br><img src="assets/tools/illustrator.svg" width="18" height="18" align="middle" alt="" title="Illustrator"> Ill&#8203;us&shy;tr&#8203;ator</td>
-      <td>Wire&shy;fra&#8203;mes, UI kits and scr&#8203;een lay&#8203;outs</td>
+      <td>Wire&shy;fra&#8203;mes, UI kits and lay&#8203;outs</td>
     </tr>
     <tr>
       <td align="center"><sub>03</sub></td>
@@ -59,7 +59,7 @@ I study **Computer Science and Engineering** and build tools for people who work
       <td align="center"><sub>08</sub></td>
       <td align="center"><img src="assets/skills/icons/browser-extensions.svg" title="Browser Extensions" width="24" height="24" alt=""><br><strong>Bro&#8203;w&shy;ser Ex&#8203;ten&shy;si&#8203;ons</strong></td>
       <td><img src="assets/tools/chrome-extensions.svg" width="18" height="18" align="middle" alt="" title="Chrome Extensions"> Chro&#8203;me Ex&#8203;ten&shy;si&#8203;ons<br><img src="assets/tools/git.svg" width="18" height="18" align="middle" alt="" title="Git"> Git<br><img src="assets/tools/github.svg" width="18" height="18" align="middle" alt="" title="GitHub"> Git&#8203;Hub</td>
-      <td>New tab pa&#8203;ges, brow&#8203;ser APIs and ver&#8203;sion con&#8203;trol</td>
+      <td>New tab pa&#8203;ges, brow&#8203;ser APIs and<br>ver&#8203;sion con&#8203;trol</td>
     </tr>
     <tr>
       <td align="center"><sub>09</sub></td>
@@ -69,7 +69,7 @@ I study **Computer Science and Engineering** and build tools for people who work
     </tr>
     <tr>
       <td align="center"><sub>10</sub></td>
-      <td align="center"><img src="assets/skills/icons/data-automation.svg" title="Data Visuals &amp; Automation" width="24" height="24" alt=""><br><strong>Data Vis&shy;uals &amp; Auto&shy;ma&shy;tion</strong></td>
+      <td align="center"><img src="assets/skills/icons/data-automation.svg" title="Data Visuals &amp;<br>Automation" width="24" height="24" alt=""><br><strong>Data Vis&shy;uals &amp; Auto&shy;ma&shy;tion</strong></td>
       <td><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/tools/appsheet.svg" width="18" height="18" align="middle" alt="" title="AppSheet"> App&#8203;Sh&#8203;eet<br><img src="assets/tools/google-sheets.svg" width="18" height="18" align="middle" alt="" title="Google Sheets"> Goo&#8203;gle She&#8203;ets<br><img src="assets/tools/excel.svg" width="18" height="18" align="middle" alt="" title="Excel"> Ex&#8203;cel</td>
       <td>Ch&#8203;arts, dash&shy;bo&#8203;ards, form ru&#8203;les and task al&#8203;erts</td>
     </tr>
