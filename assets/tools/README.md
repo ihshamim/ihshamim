@@ -6,8 +6,10 @@ The previous combined files, `tools-desktop.svg` and `tools-mobile.svg`, are ret
 
 ## Sources and credits
 
+- The [Chrome Extensions icon](https://developer.chrome.com/static/docs/extensions/images/home-hero.svg?hl=bn) comes from Google’s Chrome for Developers site. The artwork is unchanged, with a title and dimensions added for the profile.
+
 - [Skill Icons](https://github.com/tandpfun/skill-icons/tree/main/icons) by tandpfun supplies the original nine tiles from Illustrator through VS Code, plus Figma, TypeScript, Python, Adobe After Effects, Firebase and WordPress. Backgrounds were removed and colors adjusted for individual display. The Firebase icon uses the vector layers without the two bitmap shadows.
-- [SVGL](https://github.com/pheralb/svgl/tree/main/static/library) provides the Microsoft Excel, OpenAI, Gemini, Chrome and Canva marks. The OpenAI mark is displayed in teal.
+- [SVGL](https://github.com/pheralb/svgl/tree/main/static/library) provides the Microsoft Excel, OpenAI, Gemini and Canva marks. The OpenAI mark is displayed in teal.
 - The Google AppSheet mark is redrawn in vector form from the [AppSheet logo](https://commons.wikimedia.org/wiki/File:Google_AppSheet_Logo.svg).
 - [Google Sheets](https://github.com/selfhst/icons/blob/main/svg/google-sheets.svg) and [CapCut artwork](https://github.com/selfhst/icons/blob/main/svg/capcut.svg) by [selfh.st/icons](https://github.com/selfhst/icons) are scaled for the profile under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 - [Blogger artwork](https://github.com/simple-icons/simple-icons/blob/develop/icons/blogger.svg) from Simple Icons is displayed in orange and white.
