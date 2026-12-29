@@ -1,0 +1,62 @@
+# Tools artwork
+
+The [desktop](tools-desktop.svg) and [mobile](tools-mobile.svg) grids display the same 18 logos in the same order. The profile selects the mobile grid up to 767 px. The animations stop when reduced motion is enabled.
+
+## Sources and credits
+
+- [Skill Icons](https://github.com/tandpfun/skill-icons/tree/main/icons) by tandpfun supplies the nine original tiles from Illustrator through VS Code.
+- [SVGL](https://github.com/pheralb/svgl/tree/main/static/library) provides the Microsoft Excel, OpenAI, Gemini, Chrome and Canva marks. The OpenAI mark is displayed in white.
+- The Google AppSheet mark is redrawn in vector form from the [AppSheet logo](https://commons.wikimedia.org/wiki/File:Google_AppSheet_Logo.svg).
+- [Google Sheets](https://github.com/selfhst/icons/blob/main/svg/google-sheets.svg) and [CapCut artwork](https://github.com/selfhst/icons/blob/main/svg/capcut.svg) by [selfh.st/icons](https://github.com/selfhst/icons) are scaled and placed on light tiles under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- [Blogger artwork](https://github.com/simple-icons/simple-icons/blob/develop/icons/blogger.svg) from Simple Icons is displayed in orange and white.
+
+These marks identify their respective products. All trademarks belong to their owners.
+
+## License notices
+
+MIT License
+
+Copyright (c) 2022 tandpfun
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+MIT License
+
+Copyright (c) 2022 Pablo Hdez
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
