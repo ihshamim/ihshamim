@@ -7,7 +7,7 @@ def graphql(query, **variables):
         raise RuntimeError(result['errors'])
     return result['data']
 
-data=graphql("""{user(login:"ihshamim"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}}}}""")['user']
+data=graphql("""{user(login:"ihshamim"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount contributionLevel}}}}}}""")['user']
 query="""query($cursor:String){
  user(login:"ihshamim"){
   repositories(first:25,after:$cursor,privacy:PUBLIC,ownerAffiliations:OWNER,orderBy:{field:NAME,direction:ASC}){
@@ -141,4 +141,81 @@ for i,n in enumerate(weeks):
 s+='<circle class="ring" cx="36" cy="385" r="8" fill="#22615d"/><circle cx="36" cy="385" r="4" fill="#64e7d4"/>'
 s+=label(54,391,'Last Updated · '+stamp+' (UTC+6)',16,'#9edbd8')
 open('activity-wide.svg','w').write(s+'</g></g></svg>')
+
+
+
+# Contribution calendar. Render the same dated cells in both layouts.
+def contribution_card(compact):
+    weeks = data['contributionsCollection']['contributionCalendar']['weeks']
+    levels = ['NONE','FIRST_QUARTILE','SECOND_QUARTILE','THIRD_QUARTILE','FOURTH_QUARTILE']
+    greens = ['#161b22','#0e4429','#006d32','#26a641','#39d353']
+    rows = 2 if compact else 1
+    months = [(i, datetime.date.fromisoformat(d['date'])) for i,w in enumerate(weeks) for d in w['contributionDays'] if d['date'].endswith('-01')][-12:]
+    split = months[6][0] if len(months)==12 else (len(weeks)+1)//2
+    columns = max(split,len(weeks)-split) if compact else len(weeks)
+    W,H = (530,390) if compact else (960,230)
+    pitch = (W-86)/columns
+    side = pitch*.78
+    left = 64
+    def txt(x,y,value,size=15,color='#c9d1d9',anchor='start'):
+        return f'<text x="{x:.2f}" y="{y}" font-size="{size}" fill="{color}" text-anchor="{anchor}">{html.escape(value)}</text>'
+    total=sum(counts)
+    title=f"{total:,} contribution{'s' if total!=1 else ''} in the last year"
+    out=[f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}"><title>{title}</title>',
+         f'<rect x="1" y="1" width="{W-2}" height="{H-2}" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.3"/>',
+         '<g font-family="Arial,Helvetica,sans-serif">',
+         txt(19,30,title,21 if compact else 19,'#f0f6fc')]
+    if not compact:
+        out.append(txt(W-22,29,'View calendar ↗',15,'#8b949e','end'))
+    for row in range(rows):
+        offset=split*row
+        segment=weeks[offset:split] if compact and row==0 else weeks[offset:]
+        top=71+row*155
+        for col,month in months:
+            j=col-offset
+            if 0<=j<len(segment):
+                out.append(txt(min(left+j*pitch,W-44),top-9,month.strftime('%b'),16 if compact else 14))
+        route=[]
+        for k,v in [(1,'Mon'),(3,'Wed'),(5,'Fri')]:
+            out.append(txt(17,top+k*pitch+side*.9,v,16 if compact else 14))
+        for j,week in enumerate(segment):
+            x=left+j*pitch
+            for day in week['contributionDays']:
+                date=datetime.date.fromisoformat(day['date'])
+                y=top+((date.weekday()+1)%7)*pitch
+                value=day['contributionCount']
+                fill=greens[levels.index(day['contributionLevel'])]
+                out.append(f'<rect class="day" x="{x:.2f}" y="{y:.2f}" width="{side:.2f}" height="{side:.2f}" rx="2.5" fill="{fill}"><title>{date} · {value}</title></rect>')
+                if value:
+                    route.append((j,(date.weekday()+1)%7))
+        # A thin travelling outline keeps the actual level visible at all times.
+        if route:
+            route=[(0,route[0][1])]+route+[(len(segment)-1,route[-1][1])]
+            points=[route[0]]
+            for x,y in route[1:]:
+                a,b=points[-1]
+                while (a,b)!=(x,y):
+                    if a<x: a+=1
+                    else: b+=1 if y>b else -1
+                    points.append((a,b))
+            steps=[]
+            for i,(a,b) in enumerate(points):
+                steps.append(f'{8+84*i/max(1,len(points)-1):.3f}%{{transform:translate({left+a*pitch:.2f}px,{top+b*pitch:.2f}px)}}')
+            duration=max(11,len(points)*.22)
+            out.append(f'<style>@keyframes trace{row}{{'+''.join(steps)+'}</style>')
+            for i in reversed(range(5)):
+                delay=(row*duration*.47+i*.16)
+                out.append(f'<rect class="trail" width="{side:.2f}" height="{side:.2f}" rx="3" fill="none" stroke="#8fffc1" stroke-width="{2.0-i*.17}" stroke-opacity="{.94-i*.17}" style="animation:trace{row} {duration:.2f}s linear {delay:.2f}s infinite,fade {duration:.2f}s linear {delay:.2f}s infinite"/>')
+    out.append('<style>.trail{opacity:0}@keyframes fade{0%,8%,92%,100%{opacity:0}13%,87%{opacity:1}}@media(prefers-reduced-motion:reduce){.trail{animation:none!important}}</style>')
+    y=H-19
+    out.append(txt(19,y,'View calendar ↗' if compact else 'Daily contributions',16 if compact else 14,'#a2adb9'))
+    out.append(txt(W-169,y,'Less',15,'#a2adb9'))
+    for i,c in enumerate(greens):
+        out.append(f'<rect x="{W-131+i*16}" y="{y-12}" width="13" height="13" rx="2.5" fill="{c}"/>')
+    out.append(txt(W-46,y,'More',15,'#a2adb9'))
+    return ''.join(out)+'</g></svg>'
+
+for compact,filename in [(False,'snake.svg'),(True,'snake-mobile.svg')]:
+    with open(filename,'w',encoding='utf-8') as output:
+        output.write(contribution_card(compact))
 
