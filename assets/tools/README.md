@@ -22,10 +22,10 @@
 ## প্রজেক্ট
 
 ```markdown
-| 02 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | YYYY-MM-DD | Ongoing | [Name](PROFILE_URL) | [Open](PROJECT_URL) |
+| 02 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | [Open](PROJECT_URL) |
 ```
 
-নমুনার নাম, তারিখ, লিংক ও [লোগো](../projects/) বদলে নিন। লোগো না থাকলে দ্বিতীয় ঘরে শুধু একটি ড্যাশ দিন।
+নমুনার নাম, লিংক ও [লোগো](../projects/) বদলে নিন। লোগো না থাকলে দ্বিতীয় ঘরে শুধু একটি ড্যাশ দিন।
 
 প্রোফাইলের দুটি টেবিলই সরাসরি README.md থেকে দেখা যায়। নতুন SVG আইকনে `viewBox` রেখে স্কিলের জন্য `width="20" height="20"` ও টুলের জন্য `width="18" height="18"` দিন।
 
