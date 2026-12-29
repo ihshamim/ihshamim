@@ -13,7 +13,7 @@ for n in counts:
  run=run+1 if n else 0
  best=max(best,run)
 
-s='<svg xmlns="http://www.w3.org/2000/svg" width="960" height="620" viewBox="0 0 960 620"><rect width="960" height="620" rx="24" fill="#0b1226"/><g font-family="Arial,sans-serif" fill="white">'
+s='<svg xmlns="http://www.w3.org/2000/svg" width="960" height="680" viewBox="0 0 960 680"><rect width="960" height="680" rx="24" fill="#0b1226"/><g font-family="Arial,sans-serif" fill="white">'
 def label(x,y,v,z=35,c='#99b9df'):
  return f'<text x="{x}" y="{y}" font-size="{z}" fill="{c}">{html.escape(str(v))}</text>'
 for i,(k,v) in enumerate(zip(['Public repos','Stars','Contributions','Best streak'],[repos['totalCount'],sum(r['stargazerCount'] for r in repos['nodes']),sum(counts),str(best)+' days'])):
@@ -29,4 +29,9 @@ weeks=[sum(counts[i:i+7]) for i in range(0,len(counts),7)]
 for i,n in enumerate(weeks):
  h=3+105*n/max(1,max(weeks))
  s+=f'<rect x="{42+i*16.5}" y="{580-h}" width="11" height="{h}" rx="4" fill="#66cfff"/>'
+from zoneinfo import ZoneInfo
+stamp = datetime.datetime.now(ZoneInfo("Asia/Dhaka")).strftime("%d %b %Y · %I:%M %p")
+s += '<path d="M42 604H918" stroke="#284059" stroke-width="2"/>'
+s += label(42,651,'Last Updated · '+stamp+' (UTC+6)',30,'#70efdf')
 open('activity.svg','w').write(s+'</g></svg>')
+
