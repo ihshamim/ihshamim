@@ -51,10 +51,10 @@ Edit or delete one row to update or remove a project.
 
 ## GitHub activity
 
-![GitHub statistics and weekly activity](activity.svg)
+![GitHub statistics and weekly activity](activity.svg?v=2)
 
 ![Contribution snake](snake.svg)
 
 [![Profile views](https://komarev.com/ghpvc/?username=ihshamim&color=155678&style=flat-square)](https://github.com/ihshamim)
 
-<a href="mailto:ih.shamim.personal@gmail.com"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/wave-compact.svg"><img src="wave.svg" width="100%" alt="Let’s create something extraordinary together • Email IH Shamim"></picture></a>
+<a href="mailto:ih.shamim.personal@gmail.com"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/wave-compact.svg"><img src="wave.svg" width="100%" alt="Let’s create together • Email IH Shamim"></picture></a>
