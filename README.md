@@ -27,8 +27,8 @@ I study **Computer Science and Engineering** and build tools for people who work
 
 <p align="center">
   <picture>
-    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/tools/tools-mobile.svg">
-    <img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/tools/tools-desktop.svg" width="694" alt="Illustrator, Photoshop, HTML5, CSS3, JavaScript, Premiere Pro, Git, GitHub, VS Code, AppSheet, Google Sheets, Excel, CapCut, ChatGPT, Gemini, Blogger, Chrome, Canva">
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/tools/tools-mobile.svg">
+    <img src="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/tools/tools-desktop.svg" width="694" alt="Illustrator, Photoshop, HTML5, CSS3, JavaScript, Premiere Pro, Git, GitHub, VS Code, AppSheet, Google Sheets, Excel, CapCut, ChatGPT, Gemini, Blogger, Chrome, Canva, Figma, TypeScript, Python, Adobe After Effects, Firebase, WordPress">
   </picture>
 </p>
 
