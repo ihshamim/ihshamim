@@ -25,7 +25,12 @@ I study **Computer Science and Engineering** and build tools for people who work
 <img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/skills/browser-extensions.svg" width="112" alt="Extensions">
 </p>
 
-![Illustrator, Photoshop, HTML, CSS, JavaScript, Premiere Pro, Git, GitHub and VS Code](https://skillicons.dev/icons?i=ai,ps,html,css,js,pr,git,github,vscode)
+<p align="center">
+  <picture>
+    <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/tools/tools-mobile.svg">
+    <img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/tools/tools-desktop.svg" width="694" alt="Illustrator, Photoshop, HTML5, CSS3, JavaScript, Premiere Pro, Git, GitHub, VS Code, AppSheet, Google Sheets, Excel, CapCut, ChatGPT, Gemini, Blogger, Chrome, Canva">
+  </picture>
+</p>
 
 | Focus | Tools and techniques |
 | :--- | :--- |
