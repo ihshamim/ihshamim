@@ -1,21 +1,33 @@
-# Skills & Tools
+# Skills & Tools এবং Project List
 
-[Edit skills.md](https://github.com/ihshamim/ihshamim/edit/main/assets/skills/skills.md) · [View the table](../skills/skills.md) · [Check the update](https://github.com/ihshamim/ihshamim/actions/workflows/skills.yml)
+[README.md এডিট করুন](https://github.com/ihshamim/ihshamim/edit/main/README.md) · [প্রোফাইল দেখুন](https://github.com/ihshamim#skills--tools)
 
-## স্কিল ও টুল পরিবর্তন
+দুটি টেবিলই মূল README.md ফাইলে আছে। প্রতিটি স্কিল বা প্রজেক্টের জন্য একটি লাইন রাখুন।
 
-প্রথম দুই লাইন রেখে তার নিচে প্রতি লাইনে একটি স্কিল লিখুন। তিনটি অংশ আলাদা করতে | ব্যবহার করুন। টুলের নামগুলো কমা দিয়ে আলাদা করুন।
+1. নতুন সারির জন্য টেবিলের উপরের নমুনা থেকে শুধু | দিয়ে শুরু হওয়া লাইনটি কপি করে শেষ সারির নিচে বসান। মাঝখানে খালি লাইন রাখবেন না।
+2. পরিবর্তন করতে সংশ্লিষ্ট লাইনে লিখুন। সরাতে পুরো লাইনটি মুছুন। ক্রম বদলালে SN বা No. নিজে ঠিক করুন।
+3. **Preview** দেখে **Commit changes** দিয়ে main ব্রাঞ্চে সেভ করুন।
 
-```text
-Audio Editing | Adobe Audition, FL Studio | Cuts, noise removal and mixing
+## স্কিল
+
+```markdown
+| 04 | ![][audio-editing]<br>**Audio Editing** | ![][adobe-audition] Adobe Audition<br>![][fl-studio] FL Studio | Cuts, noise removal and mixing |
+| 12 | **Skill name** | Tool A<br>Tool B | Short description |
 ```
 
-- স্কিল যোগ করতে নতুন লাইন লিখুন। মুছতে সেই লাইনটি সরান। ক্রম বদলাতে লাইনটি ওপরে বা নিচে নিন।
-- একই টুল একাধিক স্কিলে রাখা যায়। এক সারিতে পরিবর্তন করলে অন্য সারি আগের মতো থাকবে।
-- **Commit changes** দিয়ে main ব্রাঞ্চে সেভ করুন। GitHub Actions সিরিয়াল নম্বর, আইকন ও দুই স্ক্রিনের টেবিল আপডেট করবে।
-- নতুন নামের লোগো না থাকলে প্রথম অক্ষর দেখা যাবে। লোগো দিতে ছোট হাতের অক্ষরে নাম লিখে স্পেসের বদলে হাইফেন দিন। যেমন FL Studio-এর জন্য [assets/tools](./) ফোল্ডারে `fl-studio.svg`। স্কিলের আইকন দিন [assets/skills/icons](../skills/icons/) ফোল্ডারে।
+- টুলের মাঝে `<br>` দিন। একটি টুল সরালে পাশের অতিরিক্ত `<br>` মুছুন।
+- ছবির জন্য `![][fl-studio]` অংশটি অন্য সারিতেও ব্যবহার করতে পারেন। শুধু নাম দিলেও চলবে।
+- নতুন আইকন [স্কিল](../skills/icons/) বা [টুল](./) ফোল্ডারে দিয়ে README.md-এর শেষে একবার ফাইলের ঠিকানা লিখুন। যেমন `[my-tool]: assets/tools/my-tool.svg`। এরপর সারিতে লিখুন `![][my-tool] My Tool`।
 
-The [renderer](../../scripts/skills.py) uses the same list for both sizes. The older tools-desktop.svg and tools-mobile.svg files are backups.
+## প্রজেক্ট
+
+```markdown
+| 02 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | YYYY-MM-DD | Ongoing | [Name](PROFILE_URL) | [Open](PROJECT_URL) |
+```
+
+নমুনার নাম, তারিখ, লিংক ও [লোগো](../projects/) বদলে নিন। লোগো না থাকলে দ্বিতীয় ঘরে শুধু একটি ড্যাশ দিন।
+
+[skills.md](../skills/skills.md) বদলালে আগের মতো আলাদা SVG ছবি তৈরি হয়। প্রোফাইলের টেবিল আপডেট করতে মূল README.md এডিট করুন।
 
 ## Sources and credits
 
