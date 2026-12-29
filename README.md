@@ -35,7 +35,7 @@ I study **Computer Science and Engineering** and build tools for people who work
       <td align="center"><sub>04</sub></td>
       <td align="center"><img src="assets/skills/icons/audio-editing.svg" title="Audio Editing" width="24" height="24" alt=""><br><strong>Au&#8203;dio Edit&#8203;ing</strong></td>
       <td><img src="assets/tools/adobe-audition.svg" width="18" height="18" align="middle" alt="" title="Adobe Audition"> Ado&#8203;be Au&shy;di&shy;tion<br><img src="assets/tools/fl-studio.svg" width="18" height="18" align="middle" alt="" title="FL Studio"> FL Stu&#8203;dio</td>
-      <td>Au&#8203;dio cuts, no&#8203;ise re&#8203;mov&#8203;al and mix&#8203;ing</td>
+      <td>Cuts, no&#8203;ise re&#8203;mov&#8203;al and mix&#8203;ing</td>
     </tr>
     <tr>
       <td align="center"><sub>05</sub></td>
@@ -69,7 +69,7 @@ I study **Computer Science and Engineering** and build tools for people who work
     </tr>
     <tr>
       <td align="center"><sub>10</sub></td>
-      <td align="center"><img src="assets/skills/icons/data-automation.svg" title="Data Visuals &amp;<br>Automation" width="24" height="24" alt=""><br><strong>Data Vis&shy;uals &amp; Auto&shy;ma&shy;tion</strong></td>
+      <td align="center"><img src="assets/skills/icons/data-automation.svg" title="Data Visuals &amp; Automation" width="24" height="24" alt=""><br><strong>Data Vis&shy;uals &amp;<br>Auto&shy;ma&shy;tion</strong></td>
       <td><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/tools/appsheet.svg" width="18" height="18" align="middle" alt="" title="AppSheet"> App&#8203;Sh&#8203;eet<br><img src="assets/tools/google-sheets.svg" width="18" height="18" align="middle" alt="" title="Google Sheets"> Goo&#8203;gle She&#8203;ets<br><img src="assets/tools/excel.svg" width="18" height="18" align="middle" alt="" title="Excel"> Ex&#8203;cel</td>
       <td>Ch&#8203;arts, dash&shy;bo&#8203;ards, form ru&#8203;les and task al&#8203;erts</td>
     </tr>
