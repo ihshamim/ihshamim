@@ -22,10 +22,21 @@
 ## প্রজেক্ট
 
 ```markdown
-| 02 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | [Open](PROJECT_URL) |
+| 04 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | [DD MMM YYYY](FIRST_COMMIT_URL) | ![Active](assets/status/active.svg) | [Open ↗](PROJECT_URL) |
 ```
 
-নমুনার নাম, লিংক ও [লোগো](../projects/) বদলে নিন। লোগো না থাকলে দ্বিতীয় ঘরে শুধু একটি ড্যাশ দিন।
+নমুনার নাম, লিংক ও [লোগো](../projects/) বদলে নিন। লোগো না থাকলে দ্বিতীয় ঘরে শুধু একটি ড্যাশ দিন। **Start Date** ঘরে প্রথম পাবলিক কমিটের তারিখ ঢাকা সময় অনুযায়ী লিখুন এবং `FIRST_COMMIT_URL`-এর জায়গায় ওই কমিটের লিংক দিন।
+
+**End Date / Status** ঘরে নিচের কোড থেকে একটি বসান। কাজ শেষ হলে ব্যাজের আগে তারিখ ও `<br>` যোগ করুন। যেমন `31 Dec 2026<br>![Completed](assets/status/completed.svg)`। এখানে তারিখটি শুধু উদাহরণ। স্ট্যাটাস নিজে পরিবর্তন করতে হবে।
+
+| ব্যাজ | মূল README-তে ব্যবহারের কোড |
+| :--- | :--- |
+| ![Active](../status/active.svg) | `![Active](assets/status/active.svg)` |
+| ![In Development](../status/in-development.svg) | `![In Development](assets/status/in-development.svg)` |
+| ![Completed](../status/completed.svg) | `![Completed](assets/status/completed.svg)` |
+| ![On Hold](../status/on-hold.svg) | `![On Hold](assets/status/on-hold.svg)` |
+| ![Discontinued](../status/discontinued.svg) | `![Discontinued](assets/status/discontinued.svg)` |
+| ![Planned](../status/planned.svg) | `![Planned](assets/status/planned.svg)` |
 
 ## Sources and credits
 
