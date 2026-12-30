@@ -24,16 +24,18 @@ I study **Computer Science and Engineering** and build tools for people who swit
 
 ## <img src="assets/sections/projects.svg" width="32" height="24" alt="">Project List
 
-<!-- Copy this row directly below the last project, without a blank line.
-| 04 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | [Open](PROJECT_URL) |
-Edit or delete one row to update or remove a project.
+<!-- One line per project. Copy this example below the last row.
+| 04 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | [DD MMM YYYY](FIRST_COMMIT_URL) | ![Active](assets/status/active.svg) | [Open ↗](PROJECT_URL) |
+Badge names and end date examples are in assets/tools/README.md.
 -->
 
-| No. | Logo | Project | Description | Link |
-| :---: | :---: | :--- | :--- | :---: |
-| 01 | <img src="assets/projects/itabbd-logo.png" width="36" alt=""> | [**iTabBD**](https://github.com/ihshamim/iTabBD) | A bilingual new tab dashboard | [Install ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
-| 02 | <img src="assets/projects/bdnewspro-logo.png" width="36" alt=""> | [**BD News Pro**](https://github.com/ihshamim/bdnewspro) | Bangla news from multiple sources | [Website ↗](https://ihshamim.github.io/bdnewspro/) |
-| 03 | <img src="assets/projects/uucse67-logo.svg" width="36" alt=""> | [**UUCSE67**](https://github.com/ihshamim/Uttara-University-UUCSE67) | Class resources for CSE 67 | [Website ↗](https://ihshamim.github.io/Uttara-University-UUCSE67/) |
+| No. | Logo | Project | Description | Start Date | End Date / Status | Link |
+| :---: | :---: | :--- | :--- | :---: | :---: | :---: |
+| 01 | <img src="assets/projects/itabbd-logo.png" width="36" alt=""> | [**iTabBD**](https://github.com/ihshamim/iTabBD) | A bilingual new tab dashboard | [23 Dec 2026](https://github.com/ihshamim/iTabBD/commit/dfbe8252f76a39cb160456d5fcd9109258cc4594) | ![Active](assets/status/active.svg) | [Install ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
+| 02 | <img src="assets/projects/bdnewspro-logo.png" width="36" alt=""> | [**BD News Pro**](https://github.com/ihshamim/bdnewspro) | Bangla news from multiple sources | [06 Apr 2026](https://github.com/ihshamim/bdnewspro/commit/281f65d84dfb64c9e78d635ec114a228f0c6efad) | ![Active](assets/status/active.svg) | [Website ↗](https://ihshamim.github.io/bdnewspro/) |
+| 03 | <img src="assets/projects/uucse67-logo.svg" width="36" alt=""> | [**UUCSE67**](https://github.com/ihshamim/Uttara-University-UUCSE67) | Class resources for CSE 67 | [05 Sep 2026](https://github.com/ihshamim/Uttara-University-UUCSE67/commit/1475c6c0577bec3fc7cd6946b6b2f5c67258aab8) | ![Active](assets/status/active.svg) | [Website ↗](https://ihshamim.github.io/Uttara-University-UUCSE67/) |
+
+<sub>Start dates link to the first public commit of each project, in Dhaka time (UTC+6).</sub>
 
 [Browse all repositories ↗](https://github.com/ihshamim?tab=repositories)
 
