@@ -36,6 +36,14 @@ I’m studying **artificial intelligence**, with a focus on **generative AI**. I
 
 <p align="center"><a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><img src="assets/projects/demo.svg" alt="Live demo" width="116"></a> <a href="https://github.com/ihshamim/Uttara-University-UUCSE67"><img src="assets/projects/code.svg" alt="GitHub repository" width="116"></a></p>
 
+<a href="https://ihshamim.github.io/WeatherLiveBD/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/projects/weatherlivebd-mobile.svg?v=1"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/projects/weatherlivebd-desktop.svg?v=1" width="100%" alt="Weather Live BD · Weather forecasts and maps in Bangla and English. Built with JavaScript, Open-Meteo, Leaflet"></picture></a>
+
+<p align="center"><a href="https://ihshamim.github.io/WeatherLiveBD/"><img src="assets/projects/demo.svg" alt="Live demo" width="116"></a> <a href="https://github.com/ihshamim/WeatherLiveBD"><img src="assets/projects/code.svg" alt="GitHub repository" width="116"></a></p>
+
+<a href="https://ihshamim.github.io/AMDb/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/projects/amdb-mobile.svg?v=1"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/projects/amdb-desktop.svg?v=1" width="100%" alt="AMDb · Movie search, trailers and watchlists. Built with JavaScript, TMDB API, CSS"></picture></a>
+
+<p align="center"><a href="https://ihshamim.github.io/AMDb/"><img src="assets/projects/demo.svg" alt="Live demo" width="116"></a> <a href="https://github.com/ihshamim/AMDb"><img src="assets/projects/code.svg" alt="GitHub repository" width="116"></a></p>
+
 <picture><img src="assets/sections/divider.svg" width="100%" alt=""></picture>
 
 ## <img src="assets/sections/projects.svg" width="32" height="24" alt="">Project List
