@@ -83,3 +83,5 @@ Adjust SN when reordering. The artwork above is separate. See assets/tools/READM
 [![Profile views](https://komarev.com/ghpvc/?username=ihshamim&color=155678&style=flat-square)](https://github.com/ihshamim)
 
 <a href="mailto:ih.shamim.personal@gmail.com"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/banners/footer-mobile.svg?v=orbital1"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/banners/footer-desktop.svg?v=orbital1" width="100%" alt="Let’s create together • Email IH Shamim"></picture></a>
+
+<p align="center"><a href="#top"><img src="assets/banners/back-to-top.svg" width="156" height="46" alt="Back to top"></a></p>
