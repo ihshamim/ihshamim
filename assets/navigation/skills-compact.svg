@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140" height="44" viewBox="0 0 140 44" role="img" aria-labelledby="label">
+  <title id="label">Skills &amp; Tools</title>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2=".65">
+      <stop stop-color="#132940"/><stop offset="1" stop-color="#0c1527"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#7ac9ff"/><stop offset=".54" stop-color="#86abcf" stop-opacity=".5"/><stop offset="1" stop-color="#7ac9ff" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="flare">
+      <stop stop-color="currentColor" stop-opacity="0"/><stop offset=".5" stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="138" height="42" rx="21"/></clipPath>
+  </defs>
+  <style>
+    svg{color:#7ac9ff} .surface{fill:url(#night)} text{fill:#eff7ff} .edge{stroke:url(#rim);stroke-opacity:.62}
+    @media(prefers-color-scheme:light){
+      svg{color:#175fa5} .surface{fill:#f5f9fe} text{fill:#172f4b} .edge{stroke:#175fa5;stroke-opacity:.38}
+    }
+    .beam{opacity:0}
+    @media(prefers-reduced-motion:no-preference){
+      .beam{animation:glide 9s cubic-bezier(.35,0,.2,1) -6s infinite}
+      .icon{animation:lift 9s ease-in-out -6s infinite}
+      .down{animation:hint 9s ease-in-out -6s infinite}
+      @keyframes glide{
+        0%{transform:translateX(-32px);opacity:0}
+        6%,21%{opacity:.94}
+        29%,100%{transform:translateX(140px);opacity:0}
+      }
+      @keyframes lift{0%,25%,100%{transform:translateY(0)}12%{transform:translateY(-1.6px)}}
+      @keyframes hint{0%,8%,27%,100%{transform:translateY(0)}17%{transform:translateY(2px)}}
+    }
+  </style>
+  <rect x="1" y="1" width="138" height="42" rx="21" class="surface"/>
+  <rect x="1" y="1" width="138" height="42" rx="21" fill="currentColor" opacity=".035"/>
+  <rect x="1" y="1" width="138" height="42" rx="21" fill="none" stroke-width="1.2" class="edge"/>
+  <g clip-path="url(#clip)">
+    <g class="beam" fill="url(#flare)">
+      <rect y="41" width="32" height="2"/>
+      <path d="M0 44L14 0H46L32 44Z" opacity=".06"/>
+    </g>
+  </g>
+  <circle cx="22" cy="22.0" r="14" fill="currentColor" opacity=".12"/>
+  <g transform="translate(22 22.0)" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <g class="icon"><path transform="scale(0.78) translate(-12 -12)" d="M12 2L22 7L12 12L2 7ZM2 12L12 17L22 12M2 17L12 22L22 17"/></g>
+  </g>
+  <text x="72" y="27" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="600">Skills</text>
+  <g transform="translate(117 22)" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+    <path class="down" d="M-4.5-2L0 2.5L4.5-2"/>
+  </g>
+</svg>

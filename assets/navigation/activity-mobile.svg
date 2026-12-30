@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="54" viewBox="0 0 82 54" role="img" aria-labelledby="label">
+  <title id="label">GitHub Activity</title>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2=".65">
+      <stop stop-color="#132940"/><stop offset="1" stop-color="#0c1527"/>
+    </linearGradient>
+    <linearGradient id="rim">
+      <stop stop-color="#bea1ff"/><stop offset=".54" stop-color="#86abcf" stop-opacity=".5"/><stop offset="1" stop-color="#bea1ff" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="flare">
+      <stop stop-color="currentColor" stop-opacity="0"/><stop offset=".5" stop-color="currentColor"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clip"><rect x="1" y="1" width="80" height="52" rx="14"/></clipPath>
+  </defs>
+  <style>
+    svg{color:#bea1ff} .surface{fill:url(#night)} text{fill:#eff7ff} .edge{stroke:url(#rim);stroke-opacity:.62}
+    @media(prefers-color-scheme:light){
+      svg{color:#7244b5} .surface{fill:#f5f9fe} text{fill:#172f4b} .edge{stroke:#7244b5;stroke-opacity:.38}
+    }
+    .beam{opacity:0}
+    @media(prefers-reduced-motion:no-preference){
+      .beam{animation:glide 9s cubic-bezier(.35,0,.2,1) -3s infinite}
+      .icon{animation:lift 9s ease-in-out -3s infinite}
+      .down{animation:hint 9s ease-in-out -3s infinite}
+      @keyframes glide{
+        0%{transform:translateX(-32px);opacity:0}
+        6%,21%{opacity:.94}
+        29%,100%{transform:translateX(82px);opacity:0}
+      }
+      @keyframes lift{0%,25%,100%{transform:translateY(0)}12%{transform:translateY(-1.6px)}}
+      @keyframes hint{0%,8%,27%,100%{transform:translateY(0)}17%{transform:translateY(2px)}}
+    }
+  </style>
+  <rect x="1" y="1" width="80" height="52" rx="14" class="surface"/>
+  <rect x="1" y="1" width="80" height="52" rx="14" fill="currentColor" opacity=".035"/>
+  <rect x="1" y="1" width="80" height="52" rx="14" fill="none" stroke-width="1.2" class="edge"/>
+  <g clip-path="url(#clip)">
+    <g class="beam" fill="url(#flare)">
+      <rect y="51" width="32" height="2"/>
+      <path d="M0 54L14 0H46L32 54Z" opacity=".06"/>
+    </g>
+  </g>
+  
+  <g transform="translate(41 17)" fill="none" stroke="currentColor" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round">
+    <g class="icon"><path transform="scale(0.88) translate(-12 -12)" d="M1.5 12H6L9.5 3.5L14.5 20.5L18 12H22.5"/></g>
+  </g>
+  <text x="41" y="43" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600">Activity</text>
+  
+</svg>
