@@ -86,11 +86,11 @@ Adjust SN when reordering. The artwork above is separate. See assets/tools/READM
 
 <!-- latest-activity:start -->
 <ul>
+  <li><a href="https://github.com/ihshamim/ihshamim/commit/dd467ed2a81ce6b814728edd899c4531e4eba099">Check public repositories for commits missing from search</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:11 AM (UTC+6)</sub></li>
+  <li><a href="https://github.com/ihshamim/ihshamim/commit/7344baff88b9e24acd200abe189ec36e281779f0">Refresh the latest five public activities with the hourly profile graphics</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:09 AM (UTC+6)</sub></li>
+  <li><a href="https://github.com/ihshamim/ihshamim/commit/a90464acf09ecdefd2dc6cf49bdcef6913314b10">Show latest public work below the GitHub Activity card</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:09 AM (UTC+6)</sub></li>
+  <li><a href="https://github.com/ihshamim/ihshamim/commit/84344138a46d326128f25c0e1940dc990c5b7982">Collect five recent public activities and link to their sources</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:09 AM (UTC+6)</sub></li>
   <li><a href="https://github.com/ihshamim/ihshamim/commit/71073b7bbf6ac6b1c55a69ca7aa066ce52d31a16">Add a clock icon for recent public activity</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:09 AM (UTC+6)</sub></li>
-  <li><a href="https://github.com/ihshamim/ihshamim/commit/b849764785a04584421d80900b348383237cb8be">Link projects, skills and GitHub activity below the profile banner</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:01 AM (UTC+6)</sub></li>
-  <li><a href="https://github.com/ihshamim/ihshamim/commit/7983b50b03faf9c87af7fce55c754cd62db64db9">Add responsive animated navigation for projects, skills and activity</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:01 AM (UTC+6)</sub></li>
-  <li><a href="https://github.com/ihshamim/ihshamim/commit/92ca4f95454e9eeda9b678626ad906619f41ca04">Link the end of the profile README to the top of the page</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 09:51 AM (UTC+6)</sub></li>
-  <li><a href="https://github.com/ihshamim/ihshamim/commit/885a3d71371e7213b1bd182439c878c2fb092dde">Add an animated Back to top badge with reduced motion support</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 09:51 AM (UTC+6)</sub></li>
 </ul>
 <!-- latest-activity:end -->
 
