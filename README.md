@@ -2,13 +2,42 @@
 
 <p align="center"><a href="https://ihshamim.blogspot.com/"><img src="assets/contact/website.svg" width="112" alt="Website"/></a> <a href="mailto:ih.shamim.personal@gmail.com"><img src="assets/contact/email.svg" width="112" alt="Email"/></a> <a href="https://wa.me/8801313831234"><img src="assets/contact/whatsapp.svg" width="112" alt="WhatsApp"/></a> <a href="https://t.me/ihshamim"><img src="assets/contact/telegram.svg" width="112" alt="Telegram"/></a> <a href="https://m.me/ihshamim.fb"><img src="assets/contact/messenger.svg" width="112" alt="Messenger"/></a> <a href="https://github.com/ihshamim"><img src="assets/contact/github.svg" width="112" alt="GitHub"/></a></p>
 
-## About me
+## <img src="assets/sections/about.svg" width="32" height="24" alt="">About me
 
-I’m Shamim, a graphic designer and computer engineer based in Dhaka, Bangladesh. I’ve spent **6+ years** working across brand identity and front-end development. My favorite part is carrying a visual idea from the first sketch through to a working interface.
+I’m **IH Shamim**, a graphic and UI designer based in **Dhaka, Bangladesh**. Over the past **6+ years**, I’ve taken ideas from a first sketch to a brand identity, a screen layout or a working front end.
 
-I study **Computer Science and Engineering** and build tools for people who work in English and বাংলা. I also make videos and explore ways to use AI and automation in my design workflow.
+I study **Computer Science and Engineering** and build tools for people who switch between English and বাংলা. I also sing and edit audio for music and video projects.
 
-## Skills & Tools
+## <img src="assets/sections/featured.svg" width="32" height="24" alt="">Featured Projects
+
+<a href="https://ihshamim.github.io/iTabBD/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/projects/itabbd-mobile.svg"><img src="assets/projects/itabbd-desktop.svg" width="100%" alt="iTabBD · A bilingual new tab dashboard. Built with Chrome APIs, JavaScript, CSS"></picture></a>
+
+<p align="center"><a href="https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb"><img src="assets/projects/install.svg" alt="Install from Chrome Web Store" width="116"></a> <a href="https://github.com/ihshamim/iTabBD"><img src="assets/projects/code.svg" alt="GitHub repository" width="116"></a></p>
+
+<a href="https://ihshamim.github.io/bdnewspro/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/projects/bdnewspro-mobile.svg"><img src="assets/projects/bdnewspro-desktop.svg" width="100%" alt="BD News Pro · Bangla news from multiple sources. Built with RSS, JavaScript, GitHub Actions"></picture></a>
+
+<p align="center"><a href="https://ihshamim.github.io/bdnewspro/"><img src="assets/projects/demo.svg" alt="Live demo" width="116"></a> <a href="https://github.com/ihshamim/bdnewspro"><img src="assets/projects/code.svg" alt="GitHub repository" width="116"></a></p>
+
+<a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/projects/uucse67-mobile.svg"><img src="assets/projects/uucse67-desktop.svg" width="100%" alt="UUCSE67 · Class resources for CSE 67. Built with HTML, CSS, JavaScript, AppSheet"></picture></a>
+
+<p align="center"><a href="https://ihshamim.github.io/Uttara-University-UUCSE67/"><img src="assets/projects/demo.svg" alt="Live demo" width="116"></a> <a href="https://github.com/ihshamim/Uttara-University-UUCSE67"><img src="assets/projects/code.svg" alt="GitHub repository" width="116"></a></p>
+
+## <img src="assets/sections/projects.svg" width="32" height="24" alt="">Project List
+
+<!-- Copy this row directly below the last project, without a blank line.
+| 04 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | [Open](PROJECT_URL) |
+Edit or delete one row to update or remove a project.
+-->
+
+| No. | Logo | Project | Description | Link |
+| :---: | :---: | :--- | :--- | :---: |
+| 01 | <img src="assets/projects/itabbd-logo.png" width="36" alt=""> | [**iTabBD**](https://github.com/ihshamim/iTabBD) | A bilingual new tab dashboard | [Install ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
+| 02 | <img src="assets/projects/bdnewspro-logo.png" width="36" alt=""> | [**BD News Pro**](https://github.com/ihshamim/bdnewspro) | Bangla news from multiple sources | [Website ↗](https://ihshamim.github.io/bdnewspro/) |
+| 03 | <img src="assets/projects/uucse67-logo.svg" width="36" alt=""> | [**UUCSE67**](https://github.com/ihshamim/Uttara-University-UUCSE67) | Class resources for CSE 67 | [Website ↗](https://ihshamim.github.io/Uttara-University-UUCSE67/) |
+
+[Browse all repositories ↗](https://github.com/ihshamim?tab=repositories)
+
+## <img src="assets/sections/skills.svg" width="32" height="24" alt="">Skills & Tools
 
 <p align="center">
   <picture>
@@ -16,6 +45,9 @@ I study **Computer Science and Engineering** and build tools for people who work
     <img src="assets/skills/overview-desktop.svg" alt="Animated skill cards and tool logos. Full list below.">
   </picture>
 </p>
+
+<details>
+<summary><strong>View Skills &amp; Tools Details</strong></summary>
 
 <!-- Copy the example below the last skill without leaving a blank line. Keep the table text only.
 | 12 | **Skill name** | Tool A, Tool B | Short description |
@@ -36,22 +68,13 @@ Adjust SN when reordering. The artwork above is separate. See assets/tools/READM
 | 10 | **Data Visuals & Automation** | AppSheet, Google Sheets, Excel | Charts, dashboards, form rules and task alerts |
 | 11 | **Content Creation** | Canva, Premiere Pro, Adobe After Effects, CapCut, Adobe Audition, FL Studio, Blogger, WordPress, YouTube | Video editing, audio mixing, blog posts and social media art |
 
-## Project List
+</details>
 
-<!-- Copy this row directly below the last project, without a blank line.
-| 02 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | [Open](PROJECT_URL) |
-Edit or delete one row to update or remove a project.
--->
+## <img src="assets/sections/activity.svg" width="32" height="24" alt="">GitHub Activity
 
-| No. | Logo | Project | Description | Link |
-| :---: | :---: | :--- | :--- | :---: |
-| 01 | <img src="assets/projects/itabbd-logo.png" width="36" alt="iTabBD"> | [**iTabBD**](https://github.com/ihshamim/iTabBD) | Bilingual new tab dashboard | [Add to Chrome ↗](https://chromewebstore.google.com/detail/itabbd/ighhdkedmkcljlhoalfljokhcbmfldgb) |
+<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/generated/activity-mobile.svg"><img src="generated/activity-desktop.svg" width="100%" alt="Public repositories, stars, commits, pull requests, streaks, all languages and weekly and monthly contributions"></picture>
 
-[Browse all repositories ↗](https://github.com/ihshamim?tab=repositories)
-
-## GitHub activity
-
-<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/generated/activity-mobile.svg"><img width="100%" src="generated/activity-desktop.svg" alt="GitHub statistics and weekly activity"></picture>
+## <img src="assets/sections/calendar.svg" width="32" height="24" alt="">Contribution Calendar
 
 <a href="https://github.com/ihshamim#js-contribution-activity-description"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/generated/calendar-mobile.svg"><img width="100%" src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/generated/calendar-desktop.svg" alt="Contribution calendar for the past year. Open the interactive GitHub calendar."></picture></a>
 
