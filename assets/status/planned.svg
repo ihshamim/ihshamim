@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="28" viewBox="0 0 96 28" role="img" aria-labelledby="status">
+  <title id="status">Planned</title>
+  <style>
+    svg{color:#485b73}.surface{fill:#f0f4fa}
+    @media(prefers-color-scheme:dark){svg{color:#bbccdf}.surface{fill:#1c2736}}
+    @media(prefers-reduced-motion:no-preference){
+      .tick{animation:turn 12s linear infinite}@keyframes turn{to{transform:rotate(360deg)}}
+    }
+  </style>
+  <rect class="surface" x=".6" y=".6" width="94.8" height="26.8" rx="13.4" stroke="currentColor" stroke-opacity=".34"/>
+  <g transform="translate(16 14)" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle r="6.1" stroke-opacity=".65"/><path d="M0 0l2.4 1.7"/><path d="M0 0v-3.6" class="tick"/></g>
+  <text x="57" y="18.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="currentColor">Planned</text>
+</svg>

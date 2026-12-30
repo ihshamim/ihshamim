@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="28" viewBox="0 0 96 28" role="img" aria-labelledby="status">
+  <title id="status">On Hold</title>
+  <style>
+    svg{color:#845400}.surface{fill:#fff5d9}
+    @media(prefers-color-scheme:dark){svg{color:#ffd278}.surface{fill:#322611}}
+    @media(prefers-reduced-motion:no-preference){
+      .pause{animation:breathe 4.8s ease-in-out infinite}@keyframes breathe{50%{opacity:.54}}
+    }
+  </style>
+  <rect class="surface" x=".6" y=".6" width="94.8" height="26.8" rx="13.4" stroke="currentColor" stroke-opacity=".34"/>
+  <g transform="translate(16 14)" stroke="currentColor" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path class="pause" d="M-2.4-4v8M2.4-4v8" stroke-width="2.6"/></g>
+  <text x="57" y="18.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600" fill="currentColor">On Hold</text>
+</svg>
