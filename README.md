@@ -44,12 +44,16 @@ I’m studying **artificial intelligence**, with a focus on **generative AI**. I
 
 <p align="center"><a href="https://ihshamim.github.io/AMDb/"><img src="assets/projects/demo.svg" alt="Live demo" width="116"></a> <a href="https://github.com/ihshamim/AMDb"><img src="assets/projects/code.svg" alt="GitHub repository" width="116"></a></p>
 
+<a href="https://ihshamim.github.io/BDIslamTime/"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/projects/bdislamtime-mobile.svg?v=1"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/projects/bdislamtime-desktop.svg?v=1" width="100%" alt="BD Islam Time · Quran recitation, prayer times and daily prayer tracking. Built with JavaScript, AlAdhan and CSS"></picture></a>
+
+<p align="center"><a href="https://ihshamim.github.io/BDIslamTime/"><img src="assets/projects/demo.svg" alt="Live demo" width="116"></a> <a href="https://github.com/ihshamim/BDIslamTime"><img src="assets/projects/code.svg" alt="GitHub repository" width="116"></a></p>
+
 <picture><img src="assets/sections/divider.svg" width="100%" alt=""></picture>
 
 ## <img src="assets/sections/projects.svg" width="32" height="24" alt="">Project List
 
 <!-- One line per project. Copy this example below the last row.
-| 06 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | [DD MMM YYYY](FIRST_COMMIT_URL) | ![Active](assets/status/active.svg) | [Open ↗](PROJECT_URL) |
+| 07 | <img src="assets/projects/project-logo.png" width="36" alt=""> | [Project name](REPO_URL) | Short description | [DD MMM YYYY](FIRST_COMMIT_URL) | ![Active](assets/status/active.svg) | [Open ↗](PROJECT_URL) |
 Badge names and end date examples are in assets/tools/README.md.
 -->
 
@@ -60,6 +64,7 @@ Badge names and end date examples are in assets/tools/README.md.
 | 03 | <img src="assets/projects/uucse67-logo.svg" width="36" alt=""> | [**UUCSE67**](https://github.com/ihshamim/UUCSE67) | Class resources for CSE 67 | [05 Sep 2026](https://github.com/ihshamim/UUCSE67/commit/1475c6c0577bec3fc7cd6946b6b2f5c67258aab8) | ![Active](assets/status/active.svg) | [Website ↗](https://ihshamim.github.io/UUCSE67/) |
 | 04 | <img src="assets/projects/weatherlivebd-logo.png" width="36" alt=""> | [**Weather Live BD**](https://github.com/ihshamim/WeatherLiveBD) | Weather forecasts and maps | [30 Dec 2026](https://github.com/ihshamim/WeatherLiveBD/commit/767476429c25a8217f712b93bd48ba2e1f8501a6) | ![Active](assets/status/active.svg) | [Website ↗](https://ihshamim.github.io/WeatherLiveBD/) |
 | 05 | <img src="assets/projects/amdb-logo.svg" width="36" alt=""> | [**AMDb**](https://github.com/ihshamim/AMDb) | Movie search and watchlists | [06 Apr 2026](https://github.com/ihshamim/AMDb/commit/85f1a77093cc8611d6e58045a8bdf932e14f288b) | ![Active](assets/status/active.svg) | [Website ↗](https://ihshamim.github.io/AMDb/) |
+| 06 | <img src="assets/projects/bdislamtime-logo.png" width="36" alt=""> | [**BD Islam Time**](https://github.com/ihshamim/BDIslamTime) | Quran reader and prayer times | [30 Dec 2026](https://github.com/ihshamim/BDIslamTime/commit/87a66b059fc7708f96555ca4b557588ee4d059a5) | ![Active](assets/status/active.svg) | [Website ↗](https://ihshamim.github.io/BDIslamTime/) |
 
 <sub>Start dates link to the first public commit of each project, in Dhaka time (UTC+6).</sub>
 
