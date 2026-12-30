@@ -3,6 +3,8 @@ on:
   workflow_dispatch:
   schedule:
     - cron: '0 * * * *'
+    # Retry away from the hourly peak. Never republish a fresh scheduled snapshot.
+    - cron: '17 * * * *'
   push:
     paths: ['.github/workflows/refresh.yml', 'scripts/profile.py']
 concurrency:
@@ -19,11 +21,26 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - name: Check both cards for the current Dhaka hour
+        id: freshness
+        if: github.event_name == 'schedule'
+        shell: bash
+        run: |
+          hour=$(LC_ALL=C TZ=Asia/Dhaka date '+%d %b %Y · %I:[0-5][0-9] %p')
+          for layout in desktop mobile; do
+            test -s "generated/calendar-$layout.svg" &&
+              test -s "generated/activity-$layout.svg" &&
+              grep -q "Last Updated · $hour (UTC+6)" "generated/activity-$layout.svg" || exit 0
+          done
+          echo "current=true" >> "$GITHUB_OUTPUT"
+          echo "Both cards already reflect this hour."
       - name: Render desktop and mobile graphics
+        if: steps.freshness.outputs.current != 'true'
         run: python3 scripts/profile.py
         env:
           GH_TOKEN: ${{ github.token }}
       - name: Publish updated graphics
+        if: steps.freshness.outputs.current != 'true'
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
