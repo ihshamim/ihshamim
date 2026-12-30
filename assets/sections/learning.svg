@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="24" viewBox="0 0 32 24" role="img">
+  <title>Currently learning</title>
+  <style>
+    svg{color:#6ae5d0}
+    @media(prefers-color-scheme:light){svg{color:#087768}}
+    @media(prefers-reduced-motion:no-preference){
+      .star{animation:float 4.6s ease-in-out infinite}
+      @keyframes float{50%{transform:translateY(-1.2px)}}
+    }
+  </style>
+  <path d="M12 9Q7 5 2 6V18Q7 17 12 21Q17 17 22 18V10M12 9V21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path class="star" d="M18 1.6Q18.8 5.6 23 6.4Q18.8 7.2 18 11.4Q17.2 7.2 13 6.4Q17.2 5.6 18 1.6Z" fill="#759df3"/>
+</svg>

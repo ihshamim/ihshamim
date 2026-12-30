@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="846" height="14" viewBox="0 0 846 14" aria-hidden="true">
+  <defs>
+    <linearGradient id="line" gradientUnits="userSpaceOnUse" x1="0" x2="846">
+      <stop stop-color="#4bbcb5" stop-opacity="0"/>
+      <stop offset=".32" stop-color="#40c3bb"/>
+      <stop offset=".5" stop-color="#659fe6"/>
+      <stop offset=".68" stop-color="#9c8ee7"/>
+      <stop offset="1" stop-color="#a28ddd" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="spark">
+      <stop stop-color="#6cded2" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#5ac8e5"/>
+      <stop offset="1" stop-color="#9382ed" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .glint{opacity:0}
+    @media(prefers-reduced-motion:no-preference){
+      .glint{animation:travel 10s cubic-bezier(.33,0,.27,1) infinite}
+      .gem{animation:glow 5s ease-in-out infinite}
+      @keyframes travel{0%,15%{transform:translateX(0);opacity:0}30%,60%{opacity:.86}78%,100%{transform:translateX(333px);opacity:0}}
+      @keyframes glow{0%,100%{opacity:.62}50%{opacity:1}}
+    }
+  </style>
+  <path d="M0 7H409M437 7H846" fill="none" stroke="url(#line)" stroke-width="1.5" opacity=".52"/>
+  <g fill="url(#spark)">
+    <rect class="glint" x="0" y="6" width="76" height="2" rx="1"/>
+    <g transform="translate(846 0) scale(-1 1)"><rect class="glint" x="0" y="6" width="76" height="2" rx="1"/></g>
+  </g>
+  <g class="gem"><path d="M423 1Q424 6 429 7Q424 8 423 13Q422 8 417 7Q422 6 423 1" fill="#649fdb"/><circle cx="411" cy="7" r="1.8" fill="#40c3bb"/><circle cx="435" cy="7" r="1.8" fill="#9c8ee7"/></g>
+</svg>
