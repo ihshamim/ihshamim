@@ -1,4 +1,4 @@
-<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/banners/header-mobile.svg"><img src="assets/banners/header-desktop.svg" width="100%" alt="IH Shamim • Graphic Designer and Computer Engineer • Dhaka, Bangladesh"></picture>
+<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/banners/header-mobile.svg?v=orbital1"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/banners/header-desktop.svg?v=orbital1" width="100%" alt="IH Shamim • Graphic Designer and Computer Engineer • Dhaka, Bangladesh"></picture>
 
 <p align="center"><a href="https://ihshamim.blogspot.com/"><img src="assets/contact/website.svg" width="112" alt="Website"/></a> <a href="mailto:ih.shamim.personal@gmail.com"><img src="assets/contact/email.svg" width="112" alt="Email"/></a> <a href="https://wa.me/8801313831234"><img src="assets/contact/whatsapp.svg" width="112" alt="WhatsApp"/></a> <a href="https://t.me/ihshamim"><img src="assets/contact/telegram.svg" width="112" alt="Telegram"/></a> <a href="https://m.me/ihshamim.fb"><img src="assets/contact/messenger.svg" width="112" alt="Messenger"/></a> <a href="https://github.com/ihshamim"><img src="assets/contact/github.svg" width="112" alt="GitHub"/></a></p>
 
@@ -82,4 +82,4 @@ Adjust SN when reordering. The artwork above is separate. See assets/tools/READM
 
 [![Profile views](https://komarev.com/ghpvc/?username=ihshamim&color=155678&style=flat-square)](https://github.com/ihshamim)
 
-<a href="mailto:ih.shamim.personal@gmail.com"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/banners/footer-mobile.svg"><img src="assets/banners/footer-desktop.svg" width="100%" alt="Let’s create together • Email IH Shamim"></picture></a>
+<a href="mailto:ih.shamim.personal@gmail.com"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/banners/footer-mobile.svg?v=orbital1"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/main/assets/banners/footer-desktop.svg?v=orbital1" width="100%" alt="Let’s create together • Email IH Shamim"></picture></a>
