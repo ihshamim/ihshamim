@@ -131,6 +131,27 @@ def event_entry(event, known):
     return None
 
 
+def include_new_commits(entries):
+    """Check active public default branches before the search index catches up."""
+    repos = api(f'users/{USER}/repos?type=owner&sort=pushed&direction=desc&per_page=100')
+    for repo in repos[:10]:
+        name = repo.get('full_name', '')
+        if repo.get('private') is not False or not REPO.fullmatch(name):
+            continue
+        if len(entries) >= LIMIT and name != f'{USER}/{USER}' and repo.get('pushed_at'):
+            cutoff = sorted((e[0] for e in entries.values()), reverse=True)[LIMIT - 1]
+            if dt.datetime.fromisoformat(repo['pushed_at'].replace('Z', '+00:00')) < cutoff:
+                continue
+        try:
+            commits = api(f'repos/{name}/commits?author={USER}&per_page=8')
+            for commit in commits:
+                entry = commit_entry(dict(commit, repository=repo))
+                if entry:
+                    entries[entry[-1]] = entry
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+
+
 def latest():
     # Search also covers commits made before GitHub's recent event window.
     entries = {}
@@ -142,6 +163,10 @@ def latest():
                 entries[entry[-1]] = entry
     except (OSError, ValueError, KeyError, TypeError):
         print('::warning::Commit search unavailable. Checking public events.')
+    try:
+        include_new_commits(entries)
+    except (OSError, ValueError, KeyError, TypeError):
+        print('::warning::Direct repository check unavailable. Using the activity feeds.')
     try:
         events = api('users/' + USER + '/events/public?per_page=100')
         for event in events:
