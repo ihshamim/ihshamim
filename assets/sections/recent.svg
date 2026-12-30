@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" width="32" height="24" viewBox="0 0 32 24">
+  <title>Recent activity</title>
+  <style>
+    svg{color:#64e6d0}
+    @media(prefers-color-scheme:light){svg{color:#077769}}
+    @media(prefers-reduced-motion:no-preference){
+      .hand{animation:turn 24s linear infinite}
+      @keyframes turn{to{transform:rotate(360deg)}}
+    }
+  </style>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" stroke="currentColor">
+    <path d="M2 4v5h5M2.5 9a9.6 9.6 0 1 1 .6 7"/>
+    <g transform="translate(12 12)">
+      <path d="M0 0l3.7 2.4"/><path d="M0 0v-5.5" stroke="#6199f6" class="hand"/>
+    </g>
+  </g>
+</svg>
