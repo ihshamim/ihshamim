@@ -82,6 +82,18 @@ Adjust SN when reordering. The artwork above is separate. See assets/tools/READM
 
 <picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/activity-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/activity-desktop.svg?v=2" width="100%" alt="Public repositories, stars, commits, pull requests, streaks, all languages and weekly and monthly contributions"></picture>
 
+## <img src="assets/sections/recent.svg" width="32" height="24" alt="">Latest GitHub Activity
+
+<!-- latest-activity:start -->
+<ul>
+  <li><a href="https://github.com/ihshamim/ihshamim/commit/b849764785a04584421d80900b348383237cb8be">Link projects, skills and GitHub activity below the profile banner</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:01 AM (UTC+6)</sub></li>
+  <li><a href="https://github.com/ihshamim/ihshamim/commit/7983b50b03faf9c87af7fce55c754cd62db64db9">Add responsive animated navigation for projects, skills and activity</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:01 AM (UTC+6)</sub></li>
+  <li><a href="https://github.com/ihshamim/ihshamim/commit/92ca4f95454e9eeda9b678626ad906619f41ca04">Link the end of the profile README to the top of the page</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 09:51 AM (UTC+6)</sub></li>
+  <li><a href="https://github.com/ihshamim/ihshamim/commit/885a3d71371e7213b1bd182439c878c2fb092dde">Add an animated Back to top badge with reduced motion support</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 09:51 AM (UTC+6)</sub></li>
+  <li><a href="https://github.com/ihshamim/ihshamim/commit/80c649aa7392373d40901a0bc5e36ac873132072">Refresh the four profile banner image links</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 09:44 AM (UTC+6)</sub></li>
+</ul>
+<!-- latest-activity:end -->
+
 ## <img src="assets/sections/calendar.svg" width="32" height="24" alt="">Contribution Calendar
 
 <a href="https://github.com/ihshamim#js-contribution-activity-description"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/calendar-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/calendar-desktop.svg?v=2" width="100%" alt="Contribution calendar for the past year. Open the interactive GitHub calendar."></picture></a>
