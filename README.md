@@ -82,18 +82,6 @@ Adjust SN when reordering. The artwork above is separate. See assets/tools/READM
 
 <picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/activity-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/activity-desktop.svg?v=2" width="100%" alt="Public repositories, stars, commits, pull requests, streaks, all languages and weekly and monthly contributions"></picture>
 
-## <img src="assets/sections/recent.svg" width="32" height="24" alt="">Latest GitHub Activity
-
-<!-- latest-activity:start -->
-<ul>
-  <li><a href="https://github.com/ihshamim/ihshamim/commit/dd467ed2a81ce6b814728edd899c4531e4eba099">Check public repositories for commits missing from search</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:11 AM (UTC+6)</sub></li>
-  <li><a href="https://github.com/ihshamim/ihshamim/commit/7344baff88b9e24acd200abe189ec36e281779f0">Refresh the latest five public activities with the hourly profile graphics</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:09 AM (UTC+6)</sub></li>
-  <li><a href="https://github.com/ihshamim/ihshamim/commit/a90464acf09ecdefd2dc6cf49bdcef6913314b10">Show latest public work below the GitHub Activity card</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:09 AM (UTC+6)</sub></li>
-  <li><a href="https://github.com/ihshamim/ihshamim/commit/84344138a46d326128f25c0e1940dc990c5b7982">Collect five recent public activities and link to their sources</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:09 AM (UTC+6)</sub></li>
-  <li><a href="https://github.com/ihshamim/ihshamim/commit/71073b7bbf6ac6b1c55a69ca7aa066ce52d31a16">Add a clock icon for recent public activity</a><br><sub>Commit · ihshamim/ihshamim · 30 Dec 2026 · 10:09 AM (UTC+6)</sub></li>
-</ul>
-<!-- latest-activity:end -->
-
 ## <img src="assets/sections/calendar.svg" width="32" height="24" alt="">Contribution Calendar
 
 <a href="https://github.com/ihshamim#js-contribution-activity-description"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/calendar-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/calendar-desktop.svg?v=2" width="100%" alt="Contribution calendar for the past year. Open the interactive GitHub calendar."></picture></a>
