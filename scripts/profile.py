@@ -1,16 +1,59 @@
+"""Build both profile layouts from one snapshot of public GitHub data."""
 from pathlib import Path
+from zoneinfo import ZoneInfo
+from urllib.error import URLError
+import collections
+import datetime
+import html
+import json
+import os
+import time
+import urllib.request as u
+
 OUTPUT = Path(__file__).resolve().parents[1] / "generated"
 OUTPUT.mkdir(exist_ok=True)
-import os,json,urllib.request as u,collections,html,datetime
-def graphql(query, **variables):
-    body=json.dumps(dict(query=query,variables=variables)).encode()
-    req=u.Request('https://api.github.com/graphql',body,{'Authorization':'Bearer '+os.environ['GH_TOKEN']})
-    result=json.load(u.urlopen(req,timeout=45))
-    if result.get('errors'):
-        raise RuntimeError(result['errors'])
-    return result['data']
 
-data=graphql("""{user(login:"ihshamim"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount contributionLevel}}}}}}""")['user']
+
+def graphql(query, **variables):
+    body = json.dumps(dict(query=query, variables=variables)).encode()
+    headers = {'Authorization': 'Bearer ' + os.environ['GH_TOKEN']}
+    req = u.Request('https://api.github.com/graphql', body, headers)
+    for retry in range(3):
+        try:
+            with u.urlopen(req, timeout=45) as response:
+                result = json.load(response)
+            if result.get('errors'):
+                raise RuntimeError(result['errors'])
+            return result['data']
+        except (URLError, TimeoutError, json.JSONDecodeError):
+            if retry == 2:
+                raise
+            time.sleep(3 * (retry + 1))
+
+
+data = graphql("""{
+  user(login:"ihshamim"){
+    createdAt
+    pullRequests(first:1){totalCount}
+    contributionsCollection{
+      contributionCalendar{weeks{contributionDays{date contributionCount contributionLevel}}}
+    }
+  }
+}""")['user']
+
+# GitHub limits each collection to a year. Sum disjoint UTC calendar years.
+now = datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0)
+first = int(data['createdAt'][:4])
+fields = []
+for year in range(first, now.year + 1):
+    start = f'{year}-01-01T00:00:00Z'
+    end = now.strftime('%Y-%m-%dT%H:%M:%SZ') if year == now.year else f'{year}-12-31T23:59:59Z'
+    fields.append(f'y{year}: contributionsCollection(from:"{start}",to:"{end}")' +
+                  '{totalCommitContributions}')
+annual = graphql('{user(login:"ihshamim"){' + ' '.join(fields) + '}}')['user']
+commits = sum(year['totalCommitContributions'] for year in annual.values())
+
+# Traverse every public repository and all of its language pages.
 query="""query($cursor:String){
  user(login:"ihshamim"){
   repositories(first:25,after:$cursor,privacy:PUBLIC,ownerAffiliations:OWNER,orderBy:{field:NAME,direction:ASC}){
@@ -51,102 +94,161 @@ while True:
     cursor=page['pageInfo']['endCursor']
 days=[d for w in data['contributionsCollection']['contributionCalendar']['weeks'] for d in w['contributionDays']]
 counts=[d['contributionCount'] for d in days]
-run=best=0
-for n in counts:
- run=run+1 if n else 0
- best=max(best,run)
+weeks = data['contributionsCollection']['contributionCalendar']['weeks']
+weekly = [sum(d['contributionCount'] for d in week['contributionDays']) for week in weeks]
+months = collections.Counter()
+current = best = run = 0
+for day in days:
+    value = day['contributionCount']
+    months[day['date'][:7]] += value
+    run = run + 1 if value else 0
+    best = max(best, run)
+    # Give today until midnight before ending an active streak.
+    if value or day != days[-1]:
+        current = run
+monthly = sorted(months.items())[-12:]
+stamp = now.astimezone(ZoneInfo("Asia/Dhaka")).strftime("%d %b %Y · %I:%M %p")
+stats = [
+    ('Public repos', repos['totalCount']),
+    ('Stars', sum(r['stargazerCount'] for r in repos['nodes'])),
+    ('Total commits', commits),
+    ('Pull requests', data['pullRequests']['totalCount']),
+    ('Contributions', sum(counts)),
+    ('Active days', sum(n > 0 for n in counts)),
+    ('Current streak', current),
+    ('Best streak', best),
+]
+
+STYLE = """<style>
+text{font-family:Arial,Helvetica,sans-serif;fill:#eaf2ff}
+.muted{fill:#b6c9e0}.accent{fill:#66ead1}.surface{fill:#0d1829;stroke:#2c415a}
+.tile{fill:#15253b}.track{fill:#263b55}.line{stroke:#304861}.sky{fill:#8fc6ff}
+@media(prefers-color-scheme:light){
+ text{fill:#142943}.muted{fill:#3f5770}.accent{fill:#006f61}.sky{fill:#165d9c}
+ .surface{fill:#f6f9fd;stroke:#becfdf}.tile{fill:#e7eff8}.track{fill:#cbd9e9}.line{stroke:#bfcedd}
+}
+@media(prefers-reduced-motion:no-preference){
+ .bar,.meter{transform-box:fill-box;transform-origin:left bottom}
+ .meter{animation:extend 1.2s cubic-bezier(.18,.72,.24,1) backwards}
+ .bar{animation:rise 1s cubic-bezier(.18,.72,.24,1) backwards}
+ .pulse{animation:breath 4s ease-in-out infinite}
+ @keyframes extend{from{transform:scaleX(.02)}}
+ @keyframes rise{from{transform:scaleY(.04)}}
+ @keyframes breath{50%{opacity:.42}}
+}
+</style>
+<defs><linearGradient id="ink" x2="0" y2="1">
+<stop stop-color="#38ceb8"/><stop offset="1" stop-color="#478ce0"/>
+</linearGradient></defs>"""
 
 
-from zoneinfo import ZoneInfo
-
-stamp = datetime.datetime.now(ZoneInfo("Asia/Dhaka")).strftime("%d %b %Y · %I:%M %p")
-colors = ['#59e6cf','#8bbaff','#c5a2ff','#ffba85','#f781ab']
-def label(x,y,v,z=29,c='#c1d1e7',weight=400):
- return f'<text x="{x}" y="{y}" font-size="{z}" font-weight="{weight}" fill="{c}">{html.escape(str(v))}</text>'
-s="""<svg xmlns="http://www.w3.org/2000/svg" width="960" height="826" viewBox="0 0 960 826">
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#122643"/><stop offset="1" stop-color="#090f20"/></linearGradient>
-<linearGradient id="bar" x2="0" y2="1"><stop stop-color="#5df6d9"/><stop offset="1" stop-color="#5898ff"/></linearGradient></defs>
-<style>.usage{transform-box:fill-box;transform-origin:left center;animation:reveal 1.1s cubic-bezier(.22,.7,.25,1) backwards}@keyframes reveal{from{transform:scaleX(0)}to{transform:scaleX(1)}}.bar{transform-origin:0 733px}@keyframes grow{from{transform:scaleY(.01)}to{transform:scaleY(1)}}.bar{animation:grow .85s cubic-bezier(.2,.75,.3,1) backwards,glint 14s ease-in-out infinite}@keyframes glint{0%,20%,100%{opacity:1}10%{opacity:.84}}.ring{animation:pulse 3s ease-in-out infinite}@keyframes pulse{50%{opacity:.15}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<rect width="960" height="826" rx="32" fill="url(#bg)"/><g font-family="Arial,sans-serif">"""
-icons=['M3 2H20V22H3ZM7 2V22M11 7H16','M12 1L15 8L23 9L17 15L19 23L12 19L5 23L7 15L1 9L9 8Z','M1 13H6L10 3L14 21L18 11H23','M14 1L4 14H11L10 23L21 9H14Z']
-header=s
-
-def language_panel(svg,wide):
-    items=sorted(langs.items(),key=lambda item:(-item[1],item[0].casefold()))
-    total=sum(langs.values())
-    cols=2 if wide else 1
-    spacing=56 if wide else 86
-    y0=185 if wide else 441
-    rows=max(1,(len(items)+cols-1)//cols)
-    shift=(rows-1)*spacing
-    height=(410 if wide else 826)+shift
-    base=410 if wide else 826
-    svg=svg.replace(f'height="{base}"',f'height="{height}"').replace(f'960 {base}"',f'960 {height}"')
-    svg+=label(30 if wide else 42,149 if wide else 378,'Languages by code size',19 if wide else 34,'white',600)
-    if not items:
-        svg+=label(30 if wide else 42,y0,'No language data yet',17 if wide else 32)
-    for i,(name,size) in enumerate(items):
-        x=30+(i%2)*466 if wide else 42
-        y=y0+(i//cols)*spacing
-        width=434 if wide else 876
-        col=palette[name]
-        pct=100*size/total if total else 0
-        percent='&lt;0.1%' if 0<pct<.1 else f'{pct:.1f}%'
-        z=17 if wide else 34
-        h=7 if wide else 13
-        cy=y+(12 if wide else 19)
-        svg+=label(x,y,name,min(z,(width-6*z)//len(name)),'#dbe8fa',500)
-        svg+=f'<text x="{x+width}" y="{y}" font-size="{z}" fill="#b6cce4" text-anchor="end">{percent}</text>'
-        svg+=f'<rect x="{x}" y="{cy}" width="{width}" height="{h}" rx="{h/2}" fill="#253a54"/>'
-        bar=width*pct/100
-        svg+=f'<rect class="usage" x="{x}" y="{cy}" width="{bar:.5f}" height="{h}" rx="{h/2}" fill="{col}" style="animation-delay:{min(i,14)*.055:.3f}s"><title>{html.escape(name)} · {size:,} bytes</title></rect>'
-        svg+=f'<circle cx="{x+width-5*z}" cy="{y-z*.34}" r="{z*.24}" fill="{col}" stroke="#acbfd6" stroke-width=".6"/>'
-    return svg+f'<g transform="translate(0 {shift})">'
-
-for i,(title,value) in enumerate(zip(['Public repos','Stars','Contributions','Best streak'],[repos['totalCount'],sum(r['stargazerCount'] for r in repos['nodes']),sum(counts),str(best)+(' day' if best==1 else ' days')])):
- x,y=30+460*(i%2),28+154*(i//2)
- c=colors[i]
- s+=f'<rect x="{x}" y="{y}" width="440" height="136" rx="22" fill="#101c32" stroke="#2a405e"/><circle cx="{x+62}" cy="{y+68}" r="39" fill="{c}" opacity=".10"/><path d="{icons[i]}" transform="translate({x+39} {y+45}) scale(1.9)" stroke="{c}" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="1.8"/>'
- s+=label(x+122,y+48,title,34)+label(x+122,y+108,value,55,c,700)
-s=language_panel(s,False)
-s+=label(42,553,'Weekly activity',33,'white',600)+label(439,553,days[0]['date']+'  /  '+days[-1]['date'],32)
-weeks=[sum(d['contributionCount'] for d in w['contributionDays']) for w in data['contributionsCollection']['contributionCalendar']['weeks']]
-for y in (590,660,733):
- s+=f'<path d="M42 {y}H918" stroke="#2a405e" stroke-dasharray="5 7"/>'
-for i,n in enumerate(weeks):
- h=max(6,140*n/max(1,max(weeks))) if n else 3
- x=42+i*876/len(weeks)
- fill='url(#bar)' if n else '#405774'
- s+=f'<rect class="bar" x="{x:.2f}" y="{733-h}" width="11" height="{h}" rx="4" style="animation-delay:{i*.014:.3f}s" fill="{fill}"><title>{n} contributions</title></rect>'
-s+='<circle class="ring" cx="55" cy="784" r="15" fill="#297576"/><circle cx="55" cy="784" r="7" fill="#59e6cf"/>'
-s+=label(85,794,'Last Updated · '+stamp+' (UTC+6)',34,'#8cebdc')
-open(OUTPUT / 'activity-mobile.svg','w').write(s+'</g></g></svg>')
-
-# Wide layout for desktop
-s=header.replace("826","410").replace("733px","343px").replace('rx="32"','rx="20"')
-metrics=[repos['totalCount'],sum(r['stargazerCount'] for r in repos['nodes']),sum(counts),str(best)+(' day' if best==1 else ' days')]
-for i,(title,value) in enumerate(zip(['Public repos','Stars','Contributions','Best streak'],metrics)):
- x=24+231*i
- c=colors[i]
- s+=f'<rect x="{x}" y="22" width="219" height="88" rx="13" fill="#101c32" stroke="#263e59"/><circle cx="{x+36}" cy="66" r="20" fill="{c}" opacity=".1"/><path d="{icons[i]}" transform="translate({x+25} 55) scale(.9)" stroke="{c}" fill="none" stroke-width="1.9" stroke-linejoin="round" stroke-linecap="round"/>'
- s+=label(x+69,56,title,17)+label(x+69,88,value,29,c,700)
-s=language_panel(s,True)
-s+='<path d="M30 207H930M30 363H930" stroke="#263c54"/>'
-s+=label(30,242,'Weekly activity',19,'white',600)
-s+=f'<text x="930" y="242" text-anchor="end" font-size="16" fill="#afc2dc">{days[0]["date"]}  /  {days[-1]["date"]}</text>'
-for y in [260,301,343]:
- s+=f'<path d="M30 {y}H930" stroke="#314359" stroke-dasharray="3 6"/>'
-for i,n in enumerate(weeks):
- h=max(4,82*n/max(1,max(weeks))) if n else 2
- x=31+i*900/len(weeks)
- fill='url(#bar)' if n else '#435976'
- s+=f'<rect class="bar" x="{x:.2f}" y="{343-h}" width="10" height="{h}" rx="3" style="animation-delay:{i*.019:.3f}s" fill="{fill}"><title>{n} contributions</title></rect>'
-s+='<circle class="ring" cx="36" cy="385" r="8" fill="#22615d"/><circle cx="36" cy="385" r="4" fill="#64e7d4"/>'
-s+=label(54,391,'Last Updated · '+stamp+' (UTC+6)',16,'#9edbd8')
-open(OUTPUT / 'activity-desktop.svg','w').write(s+'</g></g></svg>')
+def label(x, y, value, size=16, cls='muted', weight=400, anchor='start', limit=None):
+    text = html.escape(str(value))
+    fit = ''
+    if limit and len(text) * size * .58 > limit:
+        fit = f' textLength="{limit}" lengthAdjust="spacingAndGlyphs"'
+    return (f'<text x="{x}" y="{y}" font-size="{size}" class="{cls}" font-weight="{weight}"'
+            f' text-anchor="{anchor}"{fit}>{text}</text>')
 
 
+def rect(x, y, w, h, r, cls, extra=''):
+    return f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="{r}" class="{cls}" {extra}/>'
 
+
+def activity(mobile):
+    width, pad, cols = (420, 18, 2) if mobile else (960, 26, 4)
+    right = width - pad
+    span = right - pad
+    title = 18 if mobile else 20
+    font = 15 if mobile else 17
+    out = []
+    def heading(y, text):
+        out.append(label(pad, y, text, title, '', 700))
+
+    cell = (span + 10) / cols
+    for i, (name, value) in enumerate(stats):
+        x, y = pad + (i % cols) * cell, pad + (i // cols) * 85
+        out.append(rect(x, y, cell - 10, 75, 11, 'tile'))
+        out.append(label(x + 15, y + 25, name, font))
+        suffix = (' day' if value == 1 else ' days') if i >= 6 else ''
+        out.append(label(x + 15, y + 57, f'{value:,}' + suffix, 25 if mobile else 28,
+                         'accent' if i % 2 == 0 else 'sky', 700, limit=cell - 36))
+
+    y = pad + (8 // cols) * 85 + 15
+    for msg in ('All-time commit contributions and pull requests.',
+                'Contributions, days and streaks cover the past year.'):
+        out.append(label(pad, y, msg, 14 if mobile else 15))
+        y += 19
+    y += 20
+    heading(y, 'Languages by code size')
+    total = sum(langs.values())
+    ncols = 1 if mobile else 2
+    step = (span + 34) / ncols
+    y += 32
+    for i, (name, size) in enumerate(langs.most_common()):
+        x = pad + i % ncols * step
+        top = y + i // ncols * 48
+        share = 100 * size / max(1, total)
+        pct = '<0.01%' if 0 < share < .01 else f'{share:.2f}%'
+        out.append(f'<g><title>{html.escape(name)} · {size:,} bytes</title>')
+        out.append(f'<circle cx="{x+5}" cy="{top-5}" r="5" fill="{html.escape(palette[name])}" stroke="#8097af" stroke-opacity=".6"/>')
+        out.append(label(x+16, top, name, font, '', 500, limit=step - 142))
+        out.append(label(x + step - 34, top, pct, font, 'muted', 400, 'end'))
+        out.append(rect(x, top + 10, step - 34, 6, 3, 'track'))
+        length = (step - 34) * share / 100
+        out.append(rect(x, top + 10, round(length, 4), 6, 3, 'meter',
+                        f'fill="{html.escape(palette[name])}" style="animation-delay:{(i%8)*.07:.2f}s"'))
+        out.append('</g>')
+    y += 48 * ((len(langs) + ncols - 1) // ncols)
+    if not langs:
+        out.append(label(pad, y, 'No public language data yet.', font))
+        y += 40
+
+    def graph(y, series, is_month):
+        pitch = span / len(series)
+        bar = pitch * (.55 if is_month else .68)
+        height = 85 if is_month else 56
+        peak = max(1, max(series))
+        for j in range(3):
+            pos = y - j * height / 2
+            out.append(f'<path class="line" d="M{pad} {pos}H{right}" stroke-dasharray="3 5"/>')
+        for i, n in enumerate(series):
+            mid = pad + (i + .5) * pitch
+            h = n / peak * height
+            if n:
+                out.append(rect(mid - bar/2, y - h, bar, h, min(4, bar/2), 'bar',
+                                f'fill="url(#ink)" style="animation-delay:{i*.5/len(series):.3f}s"'))
+            if is_month:
+                month = datetime.date.fromisoformat(monthly[i][0] + '-01').strftime('%b')
+                out.append(label(mid, y + 22, month, 13 if mobile else 16, anchor='middle'))
+                out.append(label(mid, y - h - 7, n, 13 if mobile else 15, '', 500, 'middle', pitch - 2))
+
+    heading(y, 'Monthly contributions')
+    y += 121
+    graph(y, [n for _, n in monthly], True)
+    y += 66
+    heading(y, 'Weekly activity')
+    period = [datetime.date.fromisoformat(d['date']).strftime('%d %b %y') for d in (days[0], days[-1])]
+    out.append(label(right, y, ' to '.join(period), font - 1, anchor='end'))
+    y += 77
+    graph(y, weekly, False)
+    y += 28
+    out.append(f'<path class="line" d="M{pad} {y}H{right}"/>')
+    out.append(f'<circle class="pulse accent" cx="{pad+5}" cy="{y+27}" r="4"/>')
+    out.append(label(pad + 18, y + 32, f'Last Updated · {stamp} (UTC+6)', 14 if mobile else 16, 'accent'))
+    height = y + 52
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+            f'viewBox="0 0 {width} {height}"><title>Public GitHub activity · {stamp} (UTC+6)</title>'
+            + STYLE + rect(1, 1, width-2, height-2, 18, 'surface') + ''.join(out) + '</svg>')
+
+
+CALENDAR_THEME = """<style>@media(prefers-color-scheme:light){
+text{fill:#304960}rect[fill="#0d1117"]{fill:#fff;stroke:#c4d2e1}
+.day[fill="#161b22"],rect[fill="#161b22"]{fill:#ebedf0}
+rect[fill="#0e4429"]{fill:#9be9a8}rect[fill="#006d32"]{fill:#40c463}
+rect[fill="#26a641"]{fill:#30a14e}rect[fill="#39d353"]{fill:#216e39}
+.trail{stroke:#11614b}
+}</style>"""
 # Contribution calendar. Render the same dated cells in both layouts.
 def contribution_card(compact):
     weeks = data['contributionsCollection']['contributionCalendar']['weeks']
@@ -216,9 +318,9 @@ def contribution_card(compact):
     for i,c in enumerate(greens):
         out.append(f'<rect x="{W-131+i*16}" y="{y-12}" width="13" height="13" rx="2.5" fill="{c}"/>')
     out.append(txt(W-46,y,'More',15,'#a2adb9'))
-    return ''.join(out)+'</g></svg>'
+    return ''.join(out) + CALENDAR_THEME+'</g></svg>'
 
-for compact,filename in [(False,'calendar-desktop.svg'),(True,'calendar-mobile.svg')]:
-    with open(OUTPUT / filename,'w',encoding='utf-8') as output:
-        output.write(contribution_card(compact))
 
+for compact, suffix in [(False, 'desktop'), (True, 'mobile')]:
+    for name, renderer in [('activity', activity), ('calendar', contribution_card)]:
+        (OUTPUT / f'{name}-{suffix}.svg').write_text(renderer(compact), encoding='utf-8')
