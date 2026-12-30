@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="32" height="24" viewBox="0 0 32 24" role="img"><title>about</title><style>
+text{font-family:Arial,Helvetica,sans-serif}
+.paper{fill:#0e192b;stroke:#2b4059}.ink{fill:#f2f8ff}.muted{fill:#c2d1e5}.brand{fill:#63dacc}.pen{stroke:#63dacc}.chip{fill:#1b2d45}
+@media(prefers-color-scheme:light){
+.paper{fill:#f6f9fd;stroke:#c8d7e6}.ink{fill:#112238}.muted{fill:#344e67}.brand{fill:#087568}.pen{stroke:#087568}.chip{fill:#e4edf7}}
+@media(prefers-reduced-motion:no-preference){
+.trace{animation:trace 14s linear infinite}.arrow{animation:arrow 6s ease-in-out infinite}
+@keyframes trace{to{stroke-dashoffset:-1000}}@keyframes arrow{0%,24%,100%{transform:translate(0,0)}12%{transform:translate(1.5px,-1.5px)}}}
+</style><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9"><path class="pen" d="M5 21V19A7 5 0 0 1 19 19V21 M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7Z"/><path class="trace" stroke="#649cfa" d="M5 21V19A7 5 0 0 1 19 19V21 M16 7A4 4 0 1 1 8 7A4 4 0 1 1 16 7Z" stroke-dasharray="48 152" pathLength="200" style="animation-duration:18s"/></g></svg>
