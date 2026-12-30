@@ -41,8 +41,8 @@ Edit or delete one row to update or remove a project.
 
 <p align="center">
   <picture>
-    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/skills/overview-mobile.svg">
-    <img src="assets/skills/overview-desktop.svg" alt="Animated skill cards and tool logos. Full list below.">
+    <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/skills/overview-mobile.svg?v=2">
+    <img src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/assets/skills/overview-desktop.svg?v=2" alt="Animated skill cards and tool logos. Full list below.">
   </picture>
 </p>
 
@@ -72,11 +72,11 @@ Adjust SN when reordering. The artwork above is separate. See assets/tools/READM
 
 ## <img src="assets/sections/activity.svg" width="32" height="24" alt="">GitHub Activity
 
-<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/generated/activity-mobile.svg"><img src="generated/activity-desktop.svg" width="100%" alt="Public repositories, stars, commits, pull requests, streaks, all languages and weekly and monthly contributions"></picture>
+<picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/activity-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/activity-desktop.svg?v=2" width="100%" alt="Public repositories, stars, commits, pull requests, streaks, all languages and weekly and monthly contributions"></picture>
 
 ## <img src="assets/sections/calendar.svg" width="32" height="24" alt="">Contribution Calendar
 
-<a href="https://github.com/ihshamim#js-contribution-activity-description"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/generated/calendar-mobile.svg"><img width="100%" src="https://raw.githubusercontent.com/ihshamim/ihshamim/refs/heads/main/generated/calendar-desktop.svg" alt="Contribution calendar for the past year. Open the interactive GitHub calendar."></picture></a>
+<a href="https://github.com/ihshamim#js-contribution-activity-description"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/calendar-mobile.svg?v=2"><img src="https://raw.githubusercontent.com/ihshamim/ihshamim/main/generated/calendar-desktop.svg?v=2" width="100%" alt="Contribution calendar for the past year. Open the interactive GitHub calendar."></picture></a>
 
 [![Profile views](https://komarev.com/ghpvc/?username=ihshamim&color=155678&style=flat-square)](https://github.com/ihshamim)
 
